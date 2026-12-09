@@ -1,0 +1,5332 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صبايا إب | لتجميل السيدات — كوافير • عناية • مكملات • شي إن</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    :root {
+      /* المظهر الافتراضي: هادئ، ناعم، عصري، فاخر (لؤلؤي دافئ + وردي مخملي + ذهبي هادئ) */
+      --bg-main: #fbf9f8;
+      --bg-surface: #ffffff;
+      --bg-card: #ffffff;
+      --bg-card-hover: #fdf6f8;
+      --bg-soft-tint: #f6f1f3;
+      --bg-glass: rgba(255, 255, 255, 0.90);
+      --text-primary: #231b24;
+      --text-secondary: #645866;
+      --text-muted: #938796;
+      --accent-rose: #c84b78;
+      --accent-rose-dark: #a6365f;
+      --accent-rose-soft: rgba(200, 75, 120, 0.09);
+      --accent-gold: #c6922c;
+      --accent-gold-light: #e5b85c;
+      --accent-gold-soft: rgba(198, 146, 44, 0.11);
+      --accent-emerald: #1f9d63;
+      --border-subtle: rgba(35, 27, 36, 0.08);
+      --border-highlight: rgba(200, 75, 120, 0.28);
+      --shadow-xs: 0 2px 8px rgba(35, 27, 36, 0.04);
+      --shadow-card: 0 8px 24px rgba(35, 27, 36, 0.055);
+      --shadow-float: 0 14px 34px rgba(35, 27, 36, 0.11);
+      --shadow-glow: 0 6px 18px rgba(200, 75, 120, 0.18);
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+      --radius-md: 13px;
+      --radius-sm: 9px;
+      --transition-smooth: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    body.dark-mode {
+      --bg-main: #110e14;
+      --bg-surface: #18141d;
+      --bg-card: #1e1924;
+      --bg-card-hover: #26202e;
+      --bg-soft-tint: #241e2b;
+      --bg-glass: rgba(20, 16, 25, 0.88);
+      --text-primary: #f7f3f8;
+      --text-secondary: #b9aebd;
+      --text-muted: #827687;
+      --accent-rose: #e86695;
+      --accent-rose-dark: #c94877;
+      --accent-rose-soft: rgba(232, 102, 149, 0.14);
+      --accent-gold: #e5b34b;
+      --accent-gold-light: #f3ca72;
+      --accent-gold-soft: rgba(229, 179, 75, 0.15);
+      --accent-emerald: #2bc47d;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-highlight: rgba(232, 102, 149, 0.34);
+      --shadow-xs: 0 2px 8px rgba(0, 0, 0, 0.25);
+      --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.35);
+      --shadow-float: 0 16px 38px rgba(0, 0, 0, 0.5);
+      --shadow-glow: 0 6px 20px rgba(232, 102, 149, 0.22);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', Tahoma, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      line-height: 1.6;
+      min-height: 100vh;
+      padding-bottom: 94px;
+      overflow-x: hidden;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      background-image:
+        radial-gradient(circle at 8% 6%, rgba(200, 75, 120, 0.05), transparent 36%),
+        radial-gradient(circle at 92% 14%, rgba(198, 146, 44, 0.06), transparent 38%);
+    }
+
+    body.dark-mode {
+      background-image:
+        radial-gradient(circle at 10% 8%, rgba(232, 102, 149, 0.09), transparent 38%),
+        radial-gradient(circle at 90% 18%, rgba(229, 179, 75, 0.07), transparent 40%);
+    }
+
+    /* شريط الإعلانات العلوي (محافظ عليه كما هو بتصميم أنيق) */
+    .top-announcement {
+      background: linear-gradient(90deg, #2b1420 0%, #4a1c33 50%, #33220d 100%);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .top-announcement .badge-pill {
+      background: linear-gradient(135deg, #f3ca72, #d49d35);
+      color: #1a1204;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.71rem;
+      font-weight: 900;
+      white-space: nowrap;
+      border: none;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .top-announcement .badge-pill:hover {
+      transform: scale(1.03);
+    }
+
+    .top-announcement .offer-text {
+      flex: 1;
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* الهيدر الزجاجي المرتب */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--bg-glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 10px 14px 12px;
+      transition: var(--transition-smooth);
+    }
+
+    .header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .header-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    /* شعار المحل المستوحى من لوحة صبايا إب لتجميل السيدات */
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      user-select: none;
+      background: transparent;
+      border: none;
+      text-align: right;
+      color: inherit;
+      padding: 2px 0;
+    }
+
+    .brand-emblem {
+      width: 46px;
+      height: 46px;
+      border-radius: 15px;
+      background: linear-gradient(145deg, #17131a 0%, #261e29 100%);
+      border: 1.5px solid rgba(229, 184, 92, 0.65);
+      box-shadow: 0 6px 16px rgba(23, 19, 26, 0.18), inset 0 0 12px rgba(229, 184, 92, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      position: relative;
+      overflow: hidden;
+      transition: var(--transition-smooth);
+    }
+
+    .brand-logo:hover .brand-emblem {
+      transform: translateY(-1px) scale(1.02);
+      border-color: #f3ca72;
+    }
+
+    .brand-text-wrap {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name-row {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .brand-name {
+      font-size: 1.15rem;
+      font-weight: 900;
+      line-height: 1.15;
+      color: var(--text-primary);
+      letter-spacing: -0.2px;
+    }
+
+    .brand-name span {
+      color: var(--accent-gold);
+    }
+
+    .brand-tagline {
+      font-size: 0.69rem;
+      color: var(--text-secondary);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .brand-tagline i {
+      color: var(--accent-gold);
+      font-size: 0.62rem;
+    }
+
+    /* ترتيب أزرار الهيدر العلوية بشكل أنيق ومتناسق */
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      position: relative;
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: var(--bg-soft-tint);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 0.94rem;
+      transition: var(--transition-smooth);
+    }
+
+    .icon-btn:hover {
+      background: var(--bg-card);
+      border-color: var(--border-highlight);
+      color: var(--accent-rose);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .icon-btn:active {
+      transform: scale(0.94);
+    }
+
+    /* زر القائمة الثلاثية ≡ بتصميم Vitali العصري */
+    .menu-hamburger-btn {
+      width: 40px;
+      height: 38px;
+      border-radius: 12px;
+      background: var(--accent-rose-soft);
+      border: 1.5px solid var(--border-highlight);
+      color: var(--accent-rose);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .menu-hamburger-btn:hover,
+    .menu-hamburger-btn.active {
+      background: var(--accent-rose);
+      color: #ffffff;
+      border-color: var(--accent-rose);
+      box-shadow: var(--shadow-glow);
+    }
+
+    .icon-btn .mini-badge {
+      position: absolute;
+      top: -4px;
+      left: -4px;
+      min-width: 17px;
+      height: 17px;
+      border-radius: 999px;
+      background: var(--accent-rose);
+      color: #fff;
+      font-size: 0.63rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 4px;
+      box-shadow: 0 2px 6px rgba(200, 75, 120, 0.35);
+    }
+
+    /* شريط البحث السلس */
+    .search-bar {
+      display: flex;
+      align-items: center;
+      background: var(--bg-soft-tint);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 8px 13px;
+      gap: 9px;
+      transition: var(--transition-smooth);
+    }
+
+    .search-bar:focus-within {
+      background: var(--bg-surface);
+      border-color: var(--accent-rose);
+      box-shadow: 0 0 0 3px var(--accent-rose-soft);
+    }
+
+    .search-bar i.fa-search {
+      color: var(--accent-rose);
+      font-size: 0.9rem;
+    }
+
+    .search-bar input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.87rem;
+      font-weight: 600;
+    }
+
+    .search-bar input::placeholder {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .clear-search-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      display: none;
+      font-size: 0.88rem;
+      padding: 2px 4px;
+      transition: var(--transition-smooth);
+    }
+
+    .clear-search-btn.visible {
+      display: inline-flex;
+    }
+
+    .clear-search-btn:hover {
+      color: var(--accent-rose);
+    }
+
+    /* القائمة الرئيسية المنسدلة (أشكال القوائم الأنيقة) */
+    .main-menu-panel {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.36s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease, margin 0.25s ease;
+    }
+
+    .main-menu-panel.open {
+      max-height: 460px;
+      opacity: 1;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    @media (min-width: 640px) {
+      .menu-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (min-width: 960px) {
+      .menu-grid {
+        grid-template-columns: repeat(6, 1fr);
+      }
+    }
+
+    .menu-card-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      font-family: inherit;
+      text-align: right;
+      color: var(--text-primary);
+      transition: var(--transition-smooth);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .menu-card-item:hover {
+      border-color: var(--border-highlight);
+      background: var(--bg-card-hover);
+      transform: translateY(-2px);
+    }
+
+    .menu-card-item.active {
+      background: linear-gradient(135deg, var(--accent-rose) 0%, var(--accent-rose-dark) 100%);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: var(--shadow-glow);
+    }
+
+    .menu-card-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 11px;
+      background: var(--accent-rose-soft);
+      color: var(--accent-rose);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+      transition: var(--transition-smooth);
+    }
+
+    .menu-card-item.active .menu-card-icon {
+      background: rgba(255, 255, 255, 0.2);
+      color: #fff;
+    }
+
+    .menu-card-info {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .menu-card-title {
+      font-size: 0.8rem;
+      font-weight: 800;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .menu-card-sub {
+      font-size: 0.65rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .menu-card-item.active .menu-card-sub {
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    /* شريط القوائم الفرعية الأنيق (Sub-categories Pills) */
+    .subcats-strip {
+      max-width: 1280px;
+      margin: 10px auto 2px;
+      padding: 0 14px;
+      display: none;
+      animation: fadeSlideIn 0.28s ease;
+    }
+
+    .subcats-strip.visible {
+      display: block;
+    }
+
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(-6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .subcats-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 10px 12px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .subcats-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      padding: 0 2px;
+    }
+
+    .subcats-title {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .subcats-title i {
+      color: var(--accent-rose);
+    }
+
+    .subcats-pills-row {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      scrollbar-width: none;
+    }
+
+    .subcats-pills-row::-webkit-scrollbar {
+      display: none;
+    }
+
+    .sub-pill {
+      background: var(--bg-soft-tint);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 7px 15px;
+      font-family: inherit;
+      font-size: 0.79rem;
+      font-weight: 800;
+      white-space: nowrap;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: var(--transition-smooth);
+    }
+
+    .sub-pill:hover {
+      border-color: var(--border-highlight);
+      color: var(--text-primary);
+      background: var(--bg-card);
+    }
+
+    .sub-pill.active {
+      background: linear-gradient(135deg, var(--accent-rose) 0%, var(--accent-rose-dark) 100%);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 4px 12px rgba(200, 75, 120, 0.25);
+    }
+
+    /* بنر الترحيب والعروض المميزة */
+    .hero-section {
+      padding: 12px 14px 4px;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .hero-carousel {
+      position: relative;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      background: linear-gradient(135deg, rgba(200, 75, 120, 0.08) 0%, var(--bg-surface) 52%, rgba(198, 146, 44, 0.09) 100%);
+      box-shadow: var(--shadow-card);
+    }
+
+    .hero-track {
+      display: flex;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .hero-slide {
+      min-width: 100%;
+      padding: 18px 18px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .hero-content {
+      flex: 1;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent-rose-soft);
+      color: var(--accent-rose);
+      border: 1px solid var(--border-highlight);
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 11px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .hero-title {
+      font-size: 1.24rem;
+      font-weight: 900;
+      line-height: 1.32;
+      margin-bottom: 6px;
+      color: var(--text-primary);
+    }
+
+    .hero-title .gold {
+      color: var(--accent-gold);
+    }
+
+    .hero-sub {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+      max-width: 540px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn-primary-glow {
+      background: linear-gradient(135deg, var(--accent-rose) 0%, var(--accent-rose-dark) 100%);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-md);
+      padding: 8px 15px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: var(--shadow-glow);
+      transition: var(--transition-smooth);
+      text-decoration: none;
+    }
+
+    .btn-primary-glow:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost-gold {
+      background: var(--accent-gold-soft);
+      color: var(--accent-gold);
+      border: 1px solid rgba(198, 146, 44, 0.35);
+      border-radius: var(--radius-md);
+      padding: 8px 14px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: var(--transition-smooth);
+      text-decoration: none;
+    }
+
+    .btn-ghost-gold:hover {
+      background: rgba(198, 146, 44, 0.18);
+    }
+
+    .hero-visual {
+      width: 78px;
+      height: 78px;
+      border-radius: 22px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.95rem;
+      color: var(--accent-gold);
+      flex-shrink: 0;
+      box-shadow: var(--shadow-card);
+    }
+
+    .hero-dots {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 6px;
+    }
+
+    .hero-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--text-muted);
+      opacity: 0.45;
+      border: none;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .hero-dot.active {
+      width: 22px;
+      opacity: 1;
+      background: var(--accent-rose);
+    }
+
+    /* شريط الفرز والمعلومات */
+    .toolbar-strip {
+      max-width: 1280px;
+      margin: 12px auto 6px;
+      padding: 0 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .store-branch-info {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .branch-badge {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .branch-badge i {
+      color: var(--accent-gold);
+    }
+
+    .products-counter {
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+      font-weight: 700;
+    }
+
+    .toolbar-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sort-select {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 6px 11px;
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 700;
+      outline: none;
+      cursor: pointer;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .layout-cycle-btn {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 6px 11px;
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: var(--shadow-xs);
+      transition: var(--transition-smooth);
+    }
+
+    .layout-cycle-btn:hover {
+      border-color: var(--border-highlight);
+    }
+
+    /* قسم الحجز الخاص بالكوافير */
+    .booking-section {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 8px 14px 18px;
+      display: none;
+      animation: fadeSlideIn 0.3s ease;
+    }
+
+    .booking-section.visible {
+      display: block;
+    }
+
+    .booking-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 768px) {
+      .booking-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1080px) {
+      .booking-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 15px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: var(--transition-smooth);
+    }
+
+    .service-card:hover {
+      border-color: var(--border-highlight);
+      transform: translateY(-2px);
+    }
+
+    .service-card-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+    }
+
+    .service-icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: var(--accent-rose-soft);
+      color: var(--accent-rose);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      flex-shrink: 0;
+    }
+
+    .service-title {
+      font-size: 0.92rem;
+      font-weight: 900;
+      color: var(--text-primary);
+      margin-bottom: 3px;
+    }
+
+    .service-desc {
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .service-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border-subtle);
+      font-size: 0.76rem;
+      font-weight: 800;
+    }
+
+    .service-duration {
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .service-price-tag {
+      color: var(--accent-gold);
+    }
+
+    /* شبكة المنتجات */
+    .products-section {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 8px 14px 16px;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      transition: opacity 0.2s ease;
+    }
+
+    .products-grid.cols-3 {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .products-grid.cols-4 {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+
+    @media (min-width: 768px) {
+      .products-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+      }
+      .products-grid.cols-3 {
+        grid-template-columns: repeat(4, 1fr);
+      }
+      .products-grid.cols-4 {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    @media (min-width: 1080px) {
+      .products-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+      }
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: var(--transition-smooth);
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      content-visibility: auto;
+      contain-intrinsic-size: 270px;
+    }
+
+    .product-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-highlight);
+      transform: translateY(-2px);
+    }
+
+    .prod-img-wrap {
+      position: relative;
+      background: var(--bg-soft-tint);
+      border-radius: var(--radius-md);
+      height: 146px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px;
+      margin-bottom: 8px;
+      overflow: hidden;
+      cursor: pointer;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .products-grid.cols-3 .prod-img-wrap {
+      height: 118px;
+    }
+
+    .products-grid.cols-4 .prod-img-wrap {
+      height: 98px;
+      padding: 5px;
+    }
+
+    .prod-img-wrap img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      transition: transform 0.28s ease;
+    }
+
+    .product-card:hover .prod-img-wrap img {
+      transform: scale(1.04);
+    }
+
+    .img-placeholder-box {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      color: var(--text-secondary);
+      font-size: 0.69rem;
+      font-weight: 700;
+      text-align: center;
+      background: radial-gradient(circle at center, var(--accent-rose-soft), transparent 78%);
+    }
+
+    .img-placeholder-box i {
+      font-size: 1.45rem;
+      color: var(--accent-rose);
+      opacity: 0.85;
+    }
+
+    .prod-tag {
+      position: absolute;
+      top: 7px;
+      right: 7px;
+      background: rgba(26, 20, 30, 0.82);
+      color: #f3ca72;
+      border: 1px solid rgba(243, 202, 114, 0.35);
+      font-size: 0.62rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      z-index: 2;
+      backdrop-filter: blur(4px);
+    }
+
+    .card-float-actions {
+      position: absolute;
+      top: 7px;
+      left: 7px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      z-index: 2;
+    }
+
+    .float-act-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(35, 27, 36, 0.1);
+      color: #231b24;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 0.75rem;
+      transition: var(--transition-smooth);
+      backdrop-filter: blur(4px);
+    }
+
+    body.dark-mode .float-act-btn {
+      background: rgba(20, 16, 25, 0.78);
+      border-color: rgba(255, 255, 255, 0.14);
+      color: #fff;
+    }
+
+    .float-act-btn:hover, .float-act-btn.active {
+      background: var(--accent-rose);
+      border-color: var(--accent-rose);
+      color: #fff;
+    }
+
+    .prod-meta-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      margin-bottom: 3px;
+    }
+
+    .prod-brand {
+      font-size: 0.67rem;
+      color: var(--accent-gold);
+      font-weight: 800;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .prod-cat-label {
+      font-size: 0.62rem;
+      color: var(--text-muted);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .prod-title {
+      font-size: 0.81rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.38;
+      height: 2.76em;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      margin-bottom: 8px;
+      cursor: pointer;
+    }
+
+    .products-grid.cols-4 .prod-title {
+      font-size: 0.7rem;
+    }
+
+    .prod-price-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .prod-price {
+      font-size: 0.9rem;
+      font-weight: 900;
+      color: var(--accent-rose);
+    }
+
+    .prod-old-price {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      text-decoration: line-through;
+      font-weight: 600;
+    }
+
+    .btn-add-prod {
+      width: 100%;
+      background: linear-gradient(135deg, var(--accent-rose) 0%, var(--accent-rose-dark) 100%);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-md);
+      padding: 8px 10px;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: var(--transition-smooth);
+    }
+
+    .btn-add-prod:hover {
+      filter: brightness(1.06);
+    }
+
+    .btn-add-prod:active {
+      transform: scale(0.97);
+    }
+
+    .products-grid.cols-4 .btn-add-prod {
+      padding: 6px;
+      font-size: 0.68rem;
+    }
+
+    .load-more-wrap {
+      margin-top: 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-load-more {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border-highlight);
+      border-radius: 999px;
+      padding: 10px 24px;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: var(--shadow-card);
+      transition: var(--transition-smooth);
+    }
+
+    .btn-load-more:hover {
+      background: var(--accent-rose-soft);
+      transform: translateY(-1px);
+    }
+
+    .load-more-info {
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      font-weight: 700;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      background: var(--bg-surface);
+      border: 1px dashed var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 36px 18px;
+      text-align: center;
+      color: var(--text-secondary);
+    }
+
+    .empty-state i {
+      font-size: 2.2rem;
+      color: var(--accent-rose);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    /* بطاقة تعريف الكوافير والطلب المخصص */
+    .salon-showcase {
+      max-width: 1280px;
+      margin: 6px auto 16px;
+      padding: 0 14px;
+    }
+
+    .salon-card-box {
+      background: linear-gradient(135deg, rgba(200, 75, 120, 0.08) 0%, var(--bg-surface) 55%, rgba(198, 146, 44, 0.09) 100%);
+      border: 1px solid var(--border-highlight);
+      border-radius: var(--radius-xl);
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .salon-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .salon-title {
+      font-size: 0.98rem;
+      font-weight: 900;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 4px;
+    }
+
+    .salon-title i {
+      color: var(--accent-gold);
+    }
+
+    .salon-desc {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      max-width: 640px;
+    }
+
+    .salon-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* الشريط السفلي الثابت */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 95;
+      background: var(--bg-glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+    }
+
+    .nav-btn {
+      position: relative;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.71rem;
+      font-weight: 800;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      cursor: pointer;
+      padding: 5px 12px;
+      border-radius: var(--radius-md);
+      transition: var(--transition-smooth);
+      text-decoration: none;
+    }
+
+    .nav-btn i {
+      font-size: 1.05rem;
+    }
+
+    .nav-btn.active, .nav-btn:hover {
+      color: var(--accent-rose);
+      background: var(--accent-rose-soft);
+    }
+
+    .nav-btn .nav-badge {
+      position: absolute;
+      top: 2px;
+      right: 8px;
+      min-width: 16px;
+      height: 16px;
+      border-radius: 999px;
+      background: var(--accent-gold);
+      color: #161004;
+      font-size: 0.62rem;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 4px;
+    }
+
+    /* النوافذ المنبثقة (Modals) */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 11, 18, 0.62);
+      backdrop-filter: blur(6px);
+      z-index: 200;
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    @media (min-width: 640px) {
+      .modal-backdrop {
+        align-items: center;
+        padding: 18px;
+      }
+    }
+
+    .modal-sheet {
+      width: 100%;
+      max-width: 540px;
+      max-height: 88vh;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: var(--shadow-float);
+      animation: slideUp 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @media (min-width: 640px) {
+      .modal-sheet {
+        border-radius: var(--radius-xl);
+      }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(24px); opacity: 0.6; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .modal-head {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .modal-title {
+      font-size: 0.95rem;
+      font-weight: 900;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .close-modal-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: var(--bg-soft-tint);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+    }
+
+    .close-modal-btn:hover {
+      color: var(--text-primary);
+      border-color: var(--border-highlight);
+    }
+
+    .modal-body {
+      padding: 14px 16px;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .modal-foot {
+      padding: 12px 16px;
+      border-top: 1px solid var(--border-subtle);
+      background: var(--bg-soft-tint);
+    }
+
+    .detail-hero-img {
+      height: 195px;
+      background: var(--bg-soft-tint);
+      border-radius: var(--radius-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      margin-bottom: 12px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .detail-hero-img img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .option-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 8px 0 14px;
+    }
+
+    .option-chip {
+      background: var(--bg-soft-tint);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .option-chip.selected {
+      background: var(--accent-rose-soft);
+      border-color: var(--accent-rose);
+      color: var(--accent-rose);
+    }
+
+    .features-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin: 8px 0 14px;
+    }
+
+    .features-list li {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+    }
+
+    .features-list li i {
+      color: var(--accent-emerald);
+      margin-top: 4px;
+      font-size: 0.75rem;
+    }
+
+    .cart-item-row {
+      background: var(--bg-soft-tint);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .qty-box {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 2px 6px;
+    }
+
+    .qty-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-primary);
+      font-weight: 800;
+      cursor: pointer;
+      width: 22px;
+      height: 22px;
+    }
+
+    .form-input, .form-select {
+      width: 100%;
+      background: var(--bg-soft-tint);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 9px 12px;
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.82rem;
+      margin-bottom: 10px;
+      outline: none;
+    }
+
+    .form-input:focus, .form-select:focus {
+      border-color: var(--accent-rose);
+      background: var(--bg-surface);
+    }
+
+    .btn-whatsapp-confirm {
+      width: 100%;
+      background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 900;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 6px 18px rgba(34, 197, 94, 0.25);
+    }
+
+    /* إشعار عائم Toast */
+    .toast-banner {
+      position: fixed;
+      top: 118px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-16px);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--accent-rose);
+      border-radius: 999px;
+      padding: 8px 18px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      z-index: 300;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      box-shadow: var(--shadow-float);
+      white-space: nowrap;
+    }
+
+    .toast-banner.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- شريط الإعلانات العلوي (كما هو) -->
+  <div class="top-announcement">
+    <button class="badge-pill" onclick="resetStoreHome()"><i class="fa-solid fa-crown"></i> صبايا إب</button>
+    <div class="offer-text" id="announcementText">كوافير ومكملات وشي إن وعناية بالبشرة وعطور — تجهيز سريع في إب</div>
+    <button class="badge-pill" style="background: var(--accent-rose); color: #fff;" onclick="openCustomOrderModal()">طلب خاص</button>
+  </div>
+
+  <!-- الهيدر الزجاجي المرتب -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top-row">
+        <!-- شعار المحل المحدث المستوحى من لوحة صبايا إب لتجميل السيدات -->
+        <button class="brand-logo" onclick="resetStoreHome()" title="الرئيسية - صبايا إب">
+          <div class="brand-emblem" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="sabyaGold" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FCE29C"/>
+                  <stop offset="50%" stop-color="#E5B34B"/>
+                  <stop offset="100%" stop-color="#B88322"/>
+                </linearGradient>
+              </defs>
+              <!-- بروفيل وجه أنثوي وخصلات شعر ذهبية انسيابية مستوحاة من شعار المحل -->
+              <path d="M22 14C17 17 15 22 16 26C14 28 14 30 16 31C15 33 16 35 18 36C18 39 20 42 24 43C22 39 21 34 23 29C25 24 29 20 34 18C30 15 26 13 22 14Z" fill="url(#sabyaGold)"/>
+              <path d="M28 19C35 19 43 24 47 33C49 38 49 44 47 49C46 43 43 37 38 33C34 29 29 27 25 27C25 24 26 21 28 19Z" fill="url(#sabyaGold)"/>
+              <path d="M24 28C30 29 36 33 39 40C41 44 41 49 39 53C38 48 35 43 31 39C28 36 25 34 22 34C22 32 23 30 24 28Z" fill="url(#sabyaGold)" opacity="0.88"/>
+              <!-- أوراق التاج الذهبية -->
+              <path d="M25 13C27 9 31 8 34 9C32 12 29 14 25 13Z" fill="#FCE29C"/>
+              <path d="M31 15C34 12 38 12 41 14C38 16 34 16 31 15Z" fill="#E5B34B"/>
+            </svg>
+          </div>
+          <div class="brand-text-wrap">
+            <div class="brand-name-row">
+              <div class="brand-name">صبايا <span>إب</span></div>
+            </div>
+            <div class="brand-tagline">
+              <i class="fa-solid fa-crown"></i>
+              <span>لتجميل السيدات • كوافير ومتجر</span>
+            </div>
+          </div>
+        </button>
+
+        <!-- أزرار الهيدر المرتبة بعناية + أيقونة القائمة ≡ -->
+        <div class="header-actions">
+          <button class="icon-btn" id="themeToggleBtn" onclick="toggleThemeMode()" title="تبديل المظهر الهادئ / الليلي" aria-label="تبديل المظهر">
+            <i class="fa-solid fa-moon" id="themeIcon"></i>
+          </button>
+          <button class="icon-btn" onclick="openCustomOrderModal()" title="طلب خاص" aria-label="طلب خاص">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+          </button>
+          <button class="icon-btn" onclick="openFavoritesModal()" title="المفضلة" aria-label="المفضلة">
+            <i class="fa-regular fa-heart"></i>
+            <span class="mini-badge" id="favCountBadge">0</span>
+          </button>
+          <button class="icon-btn" onclick="openCartModal()" title="سلة المشتريات" aria-label="سلة المشتريات">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="mini-badge" id="headerCartBadge">0</span>
+          </button>
+          <button type="button" class="menu-hamburger-btn" id="menuToggleBtn" onclick="toggleMainMenu()" title="قائمة الأقسام" aria-label="قائمة الأقسام" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- شريط البحث الفوري الشامل -->
+      <div class="search-bar">
+        <i class="fa-solid fa-search"></i>
+        <input type="text" id="searchInput" placeholder="ابحثي في كل المتجر: مستحضرات كوافير، مكملات، شي إن، بشرة، عطور..." oninput="handleSearchInput()" />
+        <button class="clear-search-btn" id="clearSearchBtn" onclick="clearSearch()" title="مسح البحث" aria-label="مسح البحث">
+          <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+      </div>
+
+      <!-- القائمة الرئيسية الأنيقة عند الضغط على أيقونة ≡ -->
+      <div class="main-menu-panel" id="mainMenuPanel" aria-label="قائمة أقسام المتجر">
+        <div class="menu-grid" id="mainMenuGrid">
+          <button type="button" class="menu-card-item active" data-section="home" onclick="navigateToSection('home')">
+            <div class="menu-card-icon"><i class="fa-solid fa-store"></i></div>
+            <div class="menu-card-info">
+              <span class="menu-card-title">الرئيسية (المحل)</span>
+              <span class="menu-card-sub">تشكيلة صبايا إب</span>
+            </div>
+          </button>
+
+          <button type="button" class="menu-card-item" data-section="salon" onclick="navigateToSection('salon')">
+            <div class="menu-card-icon"><i class="fa-solid fa-scissors"></i></div>
+            <div class="menu-card-info">
+              <span class="menu-card-title">قسم الكوافير</span>
+              <span class="menu-card-sub">مستحضرات • حجز</span>
+            </div>
+          </button>
+
+          <button type="button" class="menu-card-item" data-section="supplements" onclick="navigateToSection('supplements')">
+            <div class="menu-card-icon"><i class="fa-solid fa-capsules"></i></div>
+            <div class="menu-card-info">
+              <span class="menu-card-title">المكملات الغذائية</span>
+              <span class="menu-card-sub">جمال • فيتامينات • مناعة</span>
+            </div>
+          </button>
+
+          <button type="button" class="menu-card-item" data-section="shein" onclick="navigateToSection('shein')">
+            <div class="menu-card-icon"><i class="fa-solid fa-shirt"></i></div>
+            <div class="menu-card-info">
+              <span class="menu-card-title">قسم شي إن</span>
+              <span class="menu-card-sub">أزياء • حقائب • إكسسوار</span>
+            </div>
+          </button>
+
+          <button type="button" class="menu-card-item" data-section="skincare" onclick="navigateToSection('skincare')">
+            <div class="menu-card-icon"><i class="fa-solid fa-spa"></i></div>
+            <div class="menu-card-info">
+              <span class="menu-card-title">العناية بالبشرة</span>
+              <span class="menu-card-sub">سيروم • ترطيب • نضارة</span>
+            </div>
+          </button>
+
+          <button type="button" class="menu-card-item" data-section="perfumes" onclick="navigateToSection('perfumes')">
+            <div class="menu-card-icon"><i class="fa-solid fa-gem"></i></div>
+            <div class="menu-card-info">
+              <span class="menu-card-title">العطور والإكسسوارات</span>
+              <span class="menu-card-sub">عطور • معطرات • هدايا</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- شريط القوائم الفرعية الأنيقة (يظهر تلقائياً عند اختيار المكملات أو شي إن أو الكوافير) -->
+  <div class="subcats-strip" id="subcatsStrip">
+    <div class="subcats-box">
+      <div class="subcats-header">
+        <div class="subcats-title" id="subcatsHeaderTitle">
+          <i class="fa-solid fa-sliders"></i>
+          <span>تصفية القسم</span>
+        </div>
+      </div>
+      <div class="subcats-pills-row" id="subcatsPillsRow"></div>
+    </div>
+  </div>
+
+  <!-- بنر العروض المتحرك (يظهر في الرئيسية وبشكل سلس) -->
+  <section class="hero-section" id="heroSection">
+    <div class="hero-carousel">
+      <div class="hero-track" id="heroTrack">
+        <div class="hero-slide">
+          <div class="hero-content">
+            <div class="hero-kicker"><i class="fa-solid fa-scissors"></i> صبايا إب لتجميل السيدات</div>
+            <h1 class="hero-title">جمالك وتألقك يبدأ من <span class="gold">صبايا إب</span></h1>
+            <p class="hero-sub">تشكيلة المحل الخاصة من مستحضرات الكوافير، العناية بالبشرة، العطور الفاخرة، وخدمات الصالون المتكاملة.</p>
+            <div class="hero-cta-row">
+              <button class="btn-primary-glow" onclick="navigateToSection('salon', 'الحجز')">
+                <i class="fa-solid fa-calendar-check"></i> حجز موعد كوافير
+              </button>
+              <button class="btn-ghost-gold" onclick="navigateToSection('salon', 'مستحضرات الكوافير')">
+                <i class="fa-solid fa-sparkles"></i> مستحضرات الكوافير
+              </button>
+            </div>
+          </div>
+          <div class="hero-visual"><i class="fa-solid fa-crown"></i></div>
+        </div>
+
+        <div class="hero-slide">
+          <div class="hero-content">
+            <div class="hero-kicker"><i class="fa-solid fa-capsules"></i> قسم المكملات الغذائية (فايتالي)</div>
+            <h2 class="hero-title">حيوية ونشاط و<span class="gold">عناية متكاملة</span></h2>
+            <p class="hero-sub">تصفحي أقسام الجمال، الجهاز الهضمي، الفيتامينات، المناعة، الرياضة، والرضع والأطفال بكل سهولة.</p>
+            <div class="hero-cta-row">
+              <button class="btn-primary-glow" onclick="navigateToSection('supplements', 'الكل')">
+                <i class="fa-solid fa-capsules"></i> تصفح المكملات
+              </button>
+            </div>
+          </div>
+          <div class="hero-visual"><i class="fa-solid fa-heart-pulse"></i></div>
+        </div>
+
+        <div class="hero-slide">
+          <div class="hero-content">
+            <div class="hero-kicker"><i class="fa-solid fa-shirt"></i> تشكيلة منتجات شي إن</div>
+            <h2 class="hero-title">أزياء وإكسسوارات <span class="gold">عصرية أنيقة</span></h2>
+            <p class="hero-sub">تشكيلة متنوعة ومرتبة من الفساتين، العبايات، الحقائب، والإكسسوارات بلمسة أنثوية راقية.</p>
+            <div class="hero-cta-row">
+              <button class="btn-primary-glow" onclick="navigateToSection('shein', 'الكل')">
+                <i class="fa-solid fa-bag-shopping"></i> قسم شي إن
+              </button>
+            </div>
+          </div>
+          <div class="hero-visual"><i class="fa-solid fa-gem"></i></div>
+        </div>
+      </div>
+
+      <div class="hero-dots" id="heroDots">
+        <button class="hero-dot active" onclick="goToHeroSlide(0)" aria-label="شريحة 1"></button>
+        <button class="hero-dot" onclick="goToHeroSlide(1)" aria-label="شريحة 2"></button>
+        <button class="hero-dot" onclick="goToHeroSlide(2)" aria-label="شريحة 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- شريط معلومات القسم الحالي، الفرز، وتغيير الأعمدة -->
+  <div class="toolbar-strip">
+    <div class="store-branch-info">
+      <span class="branch-badge">
+        <i class="fa-solid fa-store"></i>
+        <span id="currentSectionBadge">الرئيسية • منتجات المحل</span>
+      </span>
+      <span class="products-counter" id="productsCountLabel">عرض المنتجات</span>
+    </div>
+
+    <div class="toolbar-controls" id="toolbarControls">
+      <select class="sort-select" id="sortSelect" onchange="renderStoreView()" aria-label="ترتيب المنتجات">
+        <option value="default">الترتيب الافتراضي</option>
+        <option value="price-asc">السعر: من الأقل للأعلى</option>
+        <option value="price-desc">السعر: من الأعلى للأقل</option>
+      </select>
+
+      <button class="layout-cycle-btn" id="layoutBtn" onclick="cycleGridLayout()" title="تغيير عدد الأعمدة">
+        <i class="fa-solid fa-table-cells-large" id="layoutIcon"></i>
+        <span id="layoutLabel">2 أعمدة</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- قسم حجز خدمات الكوافير (يظهر عند اختيار قائمة "الحجز" في قسم الكوافير) -->
+  <section class="booking-section" id="bookingSection">
+    <div class="booking-grid" id="salonServicesGrid"></div>
+  </section>
+
+  <!-- شبكة المنتجات والتحميل التدريجي السريع -->
+  <main class="products-section" id="productsSection">
+    <div class="products-grid" id="productsGrid"></div>
+    <div class="load-more-wrap" id="loadMoreWrap" style="display: none;">
+      <div class="load-more-info" id="loadMoreInfo"></div>
+      <button class="btn-load-more" id="loadMoreBtn" onclick="loadMoreProducts()">
+        <i class="fa-solid fa-angles-down"></i>
+        <span>عرض المزيد من المنتجات</span>
+      </button>
+    </div>
+  </main>
+
+  <!-- بطاقة تعريف الكوافير والطلب المخصص -->
+  <section class="salon-showcase">
+    <div class="salon-card-box">
+      <div class="salon-header">
+        <div>
+          <div class="salon-title">
+            <i class="fa-solid fa-crown"></i>
+            <span>كوافير صبايا إب لتجميل السيدات — خدمة سريعة وحجوزات</span>
+          </div>
+          <p class="salon-desc">
+            احجزي موعدك في الكوافير أو اطلبي أي منتج من تشكيلة المحل أو شي إن أو المكملات الغذائية مباشرة عبر الواتساب.
+          </p>
+        </div>
+        <div class="salon-actions">
+          <button class="btn-primary-glow" onclick="navigateToSection('salon', 'الحجز')">
+            <i class="fa-solid fa-calendar-check"></i> حجز كوافير
+          </button>
+          <button class="btn-ghost-gold" onclick="openCustomOrderModal()">
+            <i class="fa-solid fa-pen-to-square"></i> طلب مخصص
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الشريط السفلي الثابت -->
+  <nav class="bottom-nav" aria-label="التنقل السفلي">
+    <button class="nav-btn active" id="navHomeBtn" onclick="resetStoreHome()">
+      <i class="fa-solid fa-house"></i>
+      <span>الرئيسية</span>
+    </button>
+    <button class="nav-btn" id="navSalonBtn" onclick="navigateToSection('salon', 'الحجز')">
+      <i class="fa-solid fa-calendar-check"></i>
+      <span>حجز كوافير</span>
+    </button>
+    <a class="nav-btn" href="https://wa.me/967777502849" target="_blank" rel="noopener">
+      <i class="fa-brands fa-whatsapp"></i>
+      <span>واتساب</span>
+    </a>
+    <button class="nav-btn" id="navCartBtn" onclick="openCartModal()">
+      <i class="fa-solid fa-bag-shopping"></i>
+      <span>السلة</span>
+      <span class="nav-badge" id="bottomCartBadge">0</span>
+    </button>
+  </nav>
+
+  <!-- نافذة تفاصيل المنتج -->
+  <div class="modal-backdrop" id="detailModal" onclick="backdropClose(event, 'detailModal')">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <span class="modal-title" id="detailModalTitle">تفاصيل المنتج</span>
+        <button class="close-modal-btn" onclick="closeModal('detailModal')" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body" id="detailModalBody"></div>
+      <div class="modal-foot" id="detailModalFoot"></div>
+    </div>
+  </div>
+
+  <!-- نافذة حجز موعد كوافير -->
+  <div class="modal-backdrop" id="bookingModal" onclick="backdropClose(event, 'bookingModal')">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <span class="modal-title"><i class="fa-solid fa-calendar-check" style="color: var(--accent-rose);"></i> تأكيد حجز موعد — كوافير صبايا إب</span>
+        <button class="close-modal-btn" onclick="closeModal('bookingModal')" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body">
+        <label style="font-size: 0.76rem; font-weight: 800; display: block; margin-bottom: 4px;">الخدمة المطلوبة</label>
+        <input type="text" class="form-input" id="bookingServiceName" readonly style="font-weight: 800; color: var(--accent-rose);" />
+
+        <label style="font-size: 0.76rem; font-weight: 800; display: block; margin-bottom: 4px;">الاسم الكريم</label>
+        <input type="text" class="form-input" id="bookingClientName" placeholder="اكتبي اسمك..." />
+
+        <label style="font-size: 0.76rem; font-weight: 800; display: block; margin-bottom: 4px;">اليوم والتاريخ المفضل</label>
+        <input type="date" class="form-input" id="bookingDate" />
+
+        <label style="font-size: 0.76rem; font-weight: 800; display: block; margin-bottom: 4px;">الفترة المناسبة</label>
+        <select class="form-select" id="bookingTimeSlot">
+          <option value="الفترة الصباحية (9:00 ص - 12:00 م)">الفترة الصباحية (9:00 ص - 12:00 م)</option>
+          <option value="فترة الظهيرة (1:00 م - 4:00 م)">فترة الظهيرة (1:00 م - 4:00 م)</option>
+          <option value="الفترة المسائية (4:00 م - 8:30 م)">الفترة المسائية (4:00 م - 8:30 م)</option>
+        </select>
+
+        <label style="font-size: 0.76rem; font-weight: 800; display: block; margin-bottom: 4px;">ملاحظات إضافية (اختياري)</label>
+        <input type="text" class="form-input" id="bookingNotes" placeholder="نوع الشعر، تفاصيل التسريحة أو المناسبة..." />
+
+        <button class="btn-whatsapp-confirm" onclick="confirmSalonBooking()">
+          <i class="fa-brands fa-whatsapp"></i> إرسال الحجز عبر الواتساب
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- نافذة السلة -->
+  <div class="modal-backdrop" id="cartModal" onclick="backdropClose(event, 'cartModal')">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <span class="modal-title"><i class="fa-solid fa-bag-shopping" style="color: var(--accent-rose);"></i> سلة مشتريات صبايا إب</span>
+        <div style="display: flex; gap: 8px; align-items: center;">
+          <button class="close-modal-btn" onclick="clearCart()" title="إفراغ السلة" style="color: #e11d48;"><i class="fa-solid fa-trash-can"></i></button>
+          <button class="close-modal-btn" onclick="closeModal('cartModal')" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+      </div>
+      <div class="modal-body" id="cartModalBody"></div>
+      <div class="modal-foot" id="cartModalFoot"></div>
+    </div>
+  </div>
+
+  <!-- نافذة المفضلة -->
+  <div class="modal-backdrop" id="favModal" onclick="backdropClose(event, 'favModal')">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <span class="modal-title"><i class="fa-solid fa-heart" style="color: var(--accent-rose);"></i> المنتجات المفضلة</span>
+        <button class="close-modal-btn" onclick="closeModal('favModal')" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body" id="favModalBody"></div>
+    </div>
+  </div>
+
+  <!-- نافذة الطلب المخصص -->
+  <div class="modal-backdrop" id="customOrderModal" onclick="backdropClose(event, 'customOrderModal')">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <span class="modal-title"><i class="fa-solid fa-wand-magic-sparkles" style="color: var(--accent-gold);"></i> طلب خاص — صبايا إب</span>
+        <button class="close-modal-btn" onclick="closeModal('customOrderModal')" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body">
+        <p style="font-size: 0.78rem; color: var(--text-secondary); margin-bottom: 12px;">
+          اكتبي اسم المنتج أو كود/مواصفات منتج شي إن أو المكمل الغذائي أو خدمة الكوافير المطلوبة لإرسالها مباشرة عبر الواتساب.
+        </p>
+        <label style="font-size: 0.76rem; font-weight: 800; display: block; margin-bottom: 4px;">نوع الطلب</label>
+        <select class="form-select" id="customType">
+          <option value="عناية وخدمات كوافير صبايا إب">عناية وخدمات كوافير صبايا إب</option>
+          <option value="منتج من تشكيلة شي إن">منتج من تشكيلة شي إن</option>
+          <option value="مكمل غذائي / فيتامينات">مكمل غذائي / فيتامينات</option>
+          <option value="عناية بالبشرة">عناية بالبشرة</option>
+          <option value="عطور وإكسسوارات">عطور وإكسسوارات</option>
+        </select>
+
+        <label style="font-size: 0.76rem; font-weight: 800; display: block; margin-bottom: 4px;">اسم المنتج أو التفاصيل / المقاس / اللون</label>
+        <input type="text" class="form-input" id="customDetails" placeholder="مثال: فستان ناعم مقاس M أو أوميغا 3 أو سيروم شعر..." />
+
+        <label style="font-size: 0.76rem; font-weight: 800; display: block; margin-bottom: 4px;">ملاحظات إضافية (اختياري)</label>
+        <input type="text" class="form-input" id="customNotes" placeholder="الحي / المنطقة أو ملاحظات أخرى..." />
+
+        <button class="btn-whatsapp-confirm" onclick="submitCustomWhatsAppOrder()">
+          <i class="fa-brands fa-whatsapp"></i> إرسال الطلب عبر الواتساب
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- إشعار سريع -->
+  <div class="toast-banner" id="toastBanner"></div>
+
+  <script>
+    const STORE_CONFIG = {
+      storeName: "صبايا إب لتجميل السيدات",
+      whatsappNumber: "967777502849",
+      currency: "ر.ي",
+      pageSize: 24
+    };
+
+    // خدمات كوافير صبايا إب لقائمة "الحجز"
+    const SALON_SERVICES = [
+      {
+        id: "srv-1",
+        title: "تسريحات عرائس وسهرات ملكية",
+        desc: "تصميم تسريحات شعر عصرية وكلاسيكية تناسب ملامحك وفستانك مع تثبيت يدوم طوال المناسبة.",
+        duration: "60 - 90 دقيقة",
+        price: "حسب التسريحة",
+        icon: "fa-crown"
+      },
+      {
+        id: "srv-2",
+        title: "جلسة بروتين وكولاجين معالج للشعر",
+        desc: "فرد وترميم وتنعيم عميق للشعر التالف والمصبوغ بتركيبات آمنة تمنح لمعاناً وانسيابية.",
+        duration: "120 دقيقة",
+        price: "حسب طول الشعر",
+        icon: "fa-wand-magic-sparkles"
+      },
+      {
+        id: "srv-3",
+        title: "صبغة شعر وهايلايت وأومبري",
+        desc: "أحدث درجات الألوان والصبغات الخالية من الأمونيا مع حماية كاملة لبصيلات الشعر.",
+        duration: "90 - 120 دقيقة",
+        price: "تبدأ من 12,000 ر.ي",
+        icon: "fa-palette"
+      },
+      {
+        id: "srv-4",
+        title: "مكياج سهرات ومناسبات ناعم وفخم",
+        desc: "مكياج احترافي يبرز جمالك الطبيعي بأرقى الماركات العالمية وثبات عالٍ.",
+        duration: "60 دقيقة",
+        price: "تبدأ من 10,000 ر.ي",
+        icon: "fa-eye"
+      },
+      {
+        id: "srv-5",
+        title: "تنظيف بشرة عميق ونضارة (هيدرافيشل)",
+        desc: "إزالة الرؤوس السوداء وترطيب عميق وتغذية البشرة بالفيتامينات والهيالورونيك.",
+        duration: "50 دقيقة",
+        price: "8,000 ر.ي",
+        icon: "fa-spa"
+      },
+      {
+        id: "srv-6",
+        title: "استشوار وويفي وحمام زيت مغذي",
+        desc: "تصفيف يومي سريع وحيوي مع حمام زيت دافئ بالزبدة والأرغان لترطيب الشعر.",
+        duration: "45 دقيقة",
+        price: "تبدأ من 4,500 ر.ي",
+        icon: "fa-scissors"
+      }
+    ];
+
+    // تعريف القوائم الفرعية لكل قسم
+    const SECTION_SUBS = {
+      salon: {
+        title: "قوائم قسم الكوافير",
+        icon: "fa-scissors",
+        defaultSub: "مستحضرات الكوافير",
+        items: [
+          { id: "مستحضرات الكوافير", label: "مستحضرات الكوافير", icon: "fa-pump-soap" },
+          { id: "الحجز", label: "الحجز", icon: "fa-calendar-check" }
+        ]
+      },
+      supplements: {
+        title: "قوائم المكملات الغذائية",
+        icon: "fa-capsules",
+        defaultSub: "الكل",
+        items: [
+          { id: "الكل", label: "الكل", icon: "fa-border-all" },
+          { id: "الجمال", label: "الجمال", icon: "fa-sparkles" },
+          { id: "الجهاز الهضمي", label: "الجهاز الهضمي", icon: "fa-leaf" },
+          { id: "الفيتامينات", label: "الفيتامينات", icon: "fa-sun" },
+          { id: "المناعة", label: "المناعة", icon: "fa-shield-heart" },
+          { id: "الرياضة", label: "الرياضة", icon: "fa-dumbbell" },
+          { id: "الرضع والاطفال", label: "الرضع والاطفال", icon: "fa-baby" }
+        ]
+      },
+      shein: {
+        title: "قوائم قسم شي إن",
+        icon: "fa-shirt",
+        defaultSub: "الكل",
+        items: [
+          { id: "الكل", label: "الكل", icon: "fa-border-all" },
+          { id: "فساتين وملابس", label: "فساتين وملابس", icon: "fa-person-dress" },
+          { id: "عبايات وكارديجان", label: "عبايات وكارديجان", icon: "fa-vest" },
+          { id: "حقائب وأحذية", label: "حقائب وأحذية", icon: "fa-bag-shopping" },
+          { id: "إكسسوارات ومجوهرات", label: "إكسسوارات ومجوهرات", icon: "fa-gem" }
+        ]
+      }
+    };
+
+    const PRODUCTS = [
+  {
+    "id": 1,
+    "brand": "صبايا إب • كوافير",
+    "name": "مجموعة عناية وترميم الشعر بعد الصبغة",
+    "price": 8500,
+    "oldPrice": 10500,
+    "category": "الكوافير والعناية",
+    "badge": "الأكثر طلباً",
+    "img": "",
+    "options": [
+      "للشعر المصبوغ",
+      "للشعر الجاف",
+      "تركيبة مكثفة"
+    ],
+    "features": [
+      "ترطيب عميق وتقليل التقصف بعد التصفيف والصبغات",
+      "يمنح الشعر لمعاناً صحياً وملمساً انسيابياً",
+      "مناسب للاستخدام المنزلي وجلسات الكوافير"
+    ]
+  },
+  {
+    "id": 2,
+    "brand": "صبايا إب • كوافير",
+    "name": "سيروم حماية الشعر من الحرارة والهيشان",
+    "price": 6200,
+    "oldPrice": 0,
+    "category": "الكوافير والعناية",
+    "badge": "لمسة كوافير",
+    "img": "",
+    "options": [
+      "حجم عادي",
+      "حجم صالون"
+    ],
+    "features": [
+      "حماية فعالة أثناء استخدام الاستشوار والفير",
+      "يخفف الهيشان ويسهل تسريح الشعر",
+      "قوام خفيف لا يثقل الشعر"
+    ]
+  },
+  {
+    "id": 3,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "طقم إكسسوارات شعر نسائية أنيقة",
+    "price": 4500,
+    "oldPrice": 5500,
+    "category": "منتجات شي إن",
+    "badge": "ترند شي إن",
+    "img": "",
+    "options": [
+      "ذهبي",
+      "فضي",
+      "وردي"
+    ],
+    "features": [
+      "تصميم أنيق مستوحى من أحدث صيحات شي إن",
+      "مثالي للتسريحات اليومية والمناسبات",
+      "خفيف ومريح على الشعر"
+    ]
+  },
+  {
+    "id": 4,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "حقيبة كتف عصرية صغيرة للسهرات والمشاوير",
+    "price": 9500,
+    "oldPrice": 0,
+    "category": "منتجات شي إن",
+    "badge": "جديد",
+    "img": "",
+    "options": [
+      "أسود",
+      "بيج",
+      "عنابي"
+    ],
+    "features": [
+      "إطلالة عصرية أنيقة تنسق بسهولة مع مختلف الملابس",
+      "مقاس عملي للهاتف والمستلزمات الأساسية",
+      "خياطة متينة وتشطيب مرتب"
+    ]
+  },
+  {
+    "id": 5,
+    "brand": "صبايا إب • بشرة",
+    "name": "غسول وسيروم ترطيب وتنظيف البشرة اليومي",
+    "price": 7200,
+    "oldPrice": 0,
+    "category": "العناية بالبشرة",
+    "badge": "نضارة",
+    "img": "",
+    "options": [
+      "بشرة مختلطة/عادية",
+      "بشرة حساسة"
+    ],
+    "features": [
+      "ينظف البشرة بلطف دون التسبب بجفاف",
+      "يمنح البشرة إحساساً بالانتعاش والنعومة",
+      "مناسب قبل المكياج وبعده"
+    ]
+  },
+  {
+    "id": 6,
+    "brand": "صبايا إب • عطور",
+    "name": "معطر جسم وشعر برائحة فواحة وثبات مميز",
+    "price": 5800,
+    "oldPrice": 6800,
+    "category": "العطور والإكسسوارات",
+    "badge": "فوحان",
+    "img": "",
+    "options": [
+      "فانيليا وورد",
+      "عنبر ومسك",
+      "فواكه منعشة"
+    ],
+    "features": [
+      "تركيبة لطيفة مناسبة للشعر والجسم والملابس",
+      "رائحة جذابة تدوم لساعات",
+      "عبوة أنيقة ومناسبة للإهداء"
+    ]
+  },
+  {
+    "id": 7,
+    "brand": "NOW Foods",
+    "name": "Biotin 10 mg",
+    "price": 6796,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الجمال",
+    "badge": "الجمال",
+    "img": "https://i.postimg.cc/7Z4m81Sk/1000019024-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يدعم نمو الشعر وصحة البشرة والأظافر",
+      "يعزز عملية التمثيل الغذائي وإنتاج الطاقة",
+      "تركيبة نباتية عالية الجودة سريعة الامتصاص"
+    ]
+  },
+  {
+    "id": 8,
+    "brand": "NOW Foods",
+    "name": "مكمل Repair Gold، عدد 60 كبسولة",
+    "price": 6796,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الجهاز الهضمي",
+    "badge": "الجهاز الهضمي",
+    "img": "https://i.postimg.cc/MGrMVbvN/1000019123-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يحتوي على إنزيمات هاضمة عالية القوة",
+      "يساعد في تخفيف وتسكين آلام العضلات والمفاصل",
+      "يعزز التعافي السريع للجسم بعد المجهود البدني"
+    ]
+  },
+  {
+    "id": 9,
+    "brand": "California Gold",
+    "name": "Omega-3 Premium Fish Oil",
+    "price": 8500,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "المناعة",
+    "badge": "الصحة العامة",
+    "img": "https://i.postimg.cc/Hs4rBCJT/1000019125-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يدعم صحة القلب والأوعية الدموية",
+      "يحسن وظائف الدماغ والتركيز والذاكرة",
+      "زيت سمك نقي مكرر ومقطر جزيئياً"
+    ]
+  },
+  {
+    "id": 10,
+    "brand": "Garden of Life",
+    "name": "Raw Probiotics Once Daily",
+    "price": 14200,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الجهاز الهضمي",
+    "badge": "الجهاز الهضمي",
+    "img": "https://i.postimg.cc/pLhBmTGm/1000019124-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يدعم صحة الجهاز الهضمي والمناعة",
+      "يحتوي على بكتيريا نافعة حية ومتنوعة",
+      "كبسولة واحدة يومياً لسهولة الاستخدام"
+    ]
+  },
+  {
+    "id": 11,
+    "brand": "Nature's Bounty",
+    "name": "Vitamin D3 5000 IU",
+    "price": 4500,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الفيتامينات",
+    "badge": "الفيتامينات",
+    "img": "https://i.postimg.cc/x16S16ZY/1000019126-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يعزز امتصاص الكالسيوم لصحة العظام والأسنان",
+      "يدعم الجهاز المناعي ووظائف الأعصاب",
+      "سهل البلع وسريع الذوبان"
+    ]
+  },
+  {
+    "id": 12,
+    "brand": "Solgar",
+    "name": "Skin, Nails & Hair Advanced",
+    "price": 11200,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الجمال",
+    "badge": "الجمال",
+    "img": "https://i.postimg.cc/JnfQ1H9x/1000019127-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "تركيبة متقدمة لتغذية الجمال الداخلي",
+      "يحتوي على الزنك والنحاس وفيتامين سي",
+      "يحفز إنتاج الكولاجين الطبيعي"
+    ]
+  },
+  {
+    "id": 13,
+    "brand": "Optimum Nutrition",
+    "name": "Gold Standard BCAA Energy",
+    "price": 13500,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الرياضة",
+    "badge": "الرياضة",
+    "img": "https://i.postimg.cc/c4QXkbJy/1000019605-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يعزز طاقة الجسم والتركيز الذهني",
+      "يمنع هدم العضلات أثناء التمارين",
+      "مزيج منعش ولذيذ الطعم"
+    ]
+  },
+  {
+    "id": 14,
+    "brand": "Life Extension",
+    "name": "Two-Per-Day Multivitamin",
+    "price": 9800,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الفيتامينات",
+    "badge": "الفيتامينات",
+    "img": "https://i.postimg.cc/yxRvHfXZ/1000019606-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "فيتامينات متعددة عالية الفعالية",
+      "مضادات أكسدة قوية لصحة الخلايا",
+      "يدعم الحيوية والنشاط اليومي العام"
+    ]
+  },
+  {
+    "id": 15,
+    "brand": "Doctor's Best",
+    "name": "High Absorption Magnesium 100%",
+    "price": 7900,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الرياضة",
+    "badge": "الرياضة",
+    "img": "https://i.postimg.cc/5tPPqQ2W/1000019608-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يدعم استرخاء العضلات والجهاز العصبي",
+      "يحسن جودة النوم ويقلل الإجهاد",
+      "شكل عالي الامتصاص وغير مزعج للمعدة"
+    ]
+  },
+  {
+    "id": 16,
+    "brand": "NOW Foods",
+    "name": "Super Enzymes Digest Formula",
+    "price": 6200,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الجهاز الهضمي",
+    "badge": "الجهاز الهضمي",
+    "img": "https://i.postimg.cc/sfMLmmSR/1000019607-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يحتوي على البيتين والبانكرياتين",
+      "يحسن هضم البروتينات والدهون والكربوهيدرات",
+      "يخفف الانتفاخ والغازات بعد الوجبات"
+    ]
+  },
+  {
+    "id": 17,
+    "brand": "California Gold",
+    "name": "Vitamin C Gummies 250mg",
+    "price": 5500,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "المناعة",
+    "badge": "المناعة",
+    "img": "https://i.postimg.cc/90srHbXY/1000019613-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "مضاد أكسدة قوي يدعم المناعة",
+      "مضغوطات هلامية بنكهة الفواكه الطبيعية",
+      "مناسب للكبار والصغار"
+    ]
+  },
+  {
+    "id": 18,
+    "brand": "Source Naturals",
+    "name": "Wellness Formula, Bio-Aligned",
+    "price": 10500,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "المناعة",
+    "badge": "المناعة",
+    "img": "https://i.postimg.cc/VLYY52p9/1000019615-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "دعم مناعي شامل متعدد الأعشاب",
+      "يحتوي على الفيتامينات والمعادن ومستخلصات نباتية",
+      "يحمي الجسم في مواسم تغير الطقس"
+    ]
+  },
+  {
+    "id": 19,
+    "brand": "Vital Proteins",
+    "name": "Collagen Peptides Powder",
+    "price": 18000,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الجمال",
+    "badge": "الجمال",
+    "img": "https://i.postimg.cc/6328jFtJ/1000019614-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يدعم مرونة البشرة وشبابها",
+      "يقوي الأظافر والشعر والمفاصل",
+      "سهل الذوبان في السوائل الباردة أو الساخنة"
+    ]
+  },
+  {
+    "id": 20,
+    "brand": "Nutricost",
+    "name": "B-Complex 100 mg",
+    "price": 7200,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الفيتامينات",
+    "badge": "الفيتامينات",
+    "img": "https://i.postimg.cc/rFLDjhbt/1000019617-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "مجموعة فيتامينات ب الكاملة لإنتاج الطاقة",
+      "يدعم صحة الجهاز العصبي وخلايا الدم الحمراء",
+      "يقلل الشعور بالإرهاق والتعب"
+    ]
+  },
+  {
+    "id": 21,
+    "brand": "NOW Foods",
+    "name": "CoQ10 100 mg with Hawthorn",
+    "price": 14900,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الرياضة",
+    "badge": "الرياضة",
+    "img": "https://i.postimg.cc/sfWBpFTb/1000019616-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يدعم صحة عضلة القلب وإنتاج الطاقة الخلوية",
+      "مضاد أكسدة قوي يحارب الشيخوخة المبكرة",
+      "مدعم بخلاصة الزعرور لفائدة مضاعفة"
+    ]
+  },
+  {
+    "id": 22,
+    "brand": "MegaFood",
+    "name": "Blood Builder Iron Supplement",
+    "price": 11900,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الفيتامينات",
+    "badge": "الفيتامينات",
+    "img": "https://i.postimg.cc/2Stmcy6v/1000019619-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يعالج نقص الحديد دون الإمساك المعتاد",
+      "مصنوع من طعام حقيقي كامل المغذيات",
+      "يزيد من مستويات الطاقة والحيوية"
+    ]
+  },
+  {
+    "id": 23,
+    "brand": "Sports Research",
+    "name": "Keto Plus MCT Oil",
+    "price": 16500,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الرياضة",
+    "badge": "الرياضة",
+    "img": "https://i.postimg.cc/zDkNm0vB/1000019618-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يعزز طاقة الكيتو والتركيز الذهني السريع",
+      "مستخلص من جوز الهند النقي 100%",
+      "يدعم حرق الدهون وصحة الأنسجة"
+    ]
+  },
+  {
+    "id": 24,
+    "brand": "Now Foods",
+    "name": "L-Glutamine 500mg Powder",
+    "price": 9100,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الجهاز الهضمي",
+    "badge": "الجهاز الهضمي",
+    "img": "https://i.postimg.cc/x8Q9vZCT/1000019621-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يدعم صحة بطانة الأمعاء وجدار الجهاز الهضمي",
+      "يساعد في استشفاء العضلات الرياضية",
+      "حمض أميني نقي وسريع الامتصاص"
+    ]
+  },
+  {
+    "id": 25,
+    "brand": "نوتريوكست",
+    "name": "الاداء كرياتين احادي الهيدرات بدون نكهات",
+    "price": 20000,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الرياضة",
+    "badge": "الرياضة",
+    "img": "https://i.postimg.cc/vHf4kB2C/1000019826-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "دعم الطاقة السريعة أثناء التمارين القصيرة والعالية الشدة",
+      "قدرة التحمل"
+    ]
+  },
+  {
+    "id": 27,
+    "brand": "ناو فودز",
+    "name": "سلسلة المنتجات الرياضية كرياتين مونوهايدريت",
+    "price": 11000,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الرياضة",
+    "badge": "الرياضة",
+    "img": "https://i.postimg.cc/L58ynm2X/1000020180-Photoroom.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "دعم الطاقة القصيرة المدى",
+      "الأداء أثناء التدريب عالي الشدة",
+      "قوة وكتلة عضلية خالية من الدهون"
+    ]
+  },
+  {
+    "id": 30,
+    "brand": "سورس ناتورالز",
+    "name": "دعم المناعة المتطور، 120 كبسولة",
+    "price": 14500,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "المناعة",
+    "badge": "المناعة",
+    "img": "https://i.postimg.cc/SQwdmJ7b/1000020218-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "دعم المناعة العامة",
+      "مضادات أكسدة",
+      "دعم الحواجز المخاطية والتناغم المناعي"
+    ]
+  },
+  {
+    "id": 34,
+    "brand": "فيتال بروتينز",
+    "name": "بيبتيدات الكولاجين، خالٍ من النكهات، 10 أونصة (284 جم)",
+    "price": 12600,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الجمال",
+    "badge": "الجمال",
+    "img": "https://i.postimg.cc/T1nZvJHG/1000021916-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يدعم نضارة البشرة وقوة الشعر والأظافر",
+      "يعزز صحة المفاصل والأربطة",
+      "خالٍ من النكهات وسريع الذوبان"
+    ]
+  },
+  {
+    "id": 39,
+    "brand": "ناو فودز",
+    "name": "ل-سيستين، 500 ملجم، 100 قرص",
+    "price": 6050,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الجمال",
+    "badge": "الجمال",
+    "img": "https://i.postimg.cc/cLL5FWWP/1000021927-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يدعم صحة البشرة والشعر والأظافر",
+      "حمض أميني بنائي مدعم بفيتامين ب6 وفيتامين سي",
+      "100 قرص لتعزيز الكيراتين"
+    ]
+  },
+  {
+    "id": 44,
+    "brand": "نوتريكوست",
+    "name": "فيتامين ك 2 + فيتامين د 3، 120 كبسولة هلامية",
+    "price": 5580,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الفيتامينات",
+    "badge": "الفيتامينات",
+    "img": "https://i.postimg.cc/KcfQt3Th/1000021937-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يعزز امتصاص الكالسيوم وتوجيهه للعظام والأسنان",
+      "يدعم صحة القلب والشرايين والجهاز المناعي"
+    ]
+  },
+  {
+    "id": 48,
+    "brand": "كاليفورنيا غولد نيوتريشن",
+    "name": "بروبيوتك 65 LactoBif، 65 مليار وحدة تشكيل مستعمرة",
+    "price": 9660,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الجهاز الهضمي",
+    "badge": "الجهاز الهضمي",
+    "img": "https://i.postimg.cc/j23zmN6D/1000021945-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يحتوي على 20 سلالة نشطة من البكتيريا النافعة",
+      "يعزز صحة الجهاز الهضمي وتوازن البكتيريا المعوية"
+    ]
+  },
+  {
+    "id": 50,
+    "brand": "ناتشورز واي",
+    "name": "Alive! أقراص متعدد فيتامينات ممتاز للمضغ للأطفال، 60 قرصاً",
+    "price": 4450,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الرضع والاطفال",
+    "badge": "الرضع والاطفال",
+    "img": "https://i.postimg.cc/cCkQ2Y7k/1000021951-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "فيتامينات متعددة متكاملة لدعم نمو ومناعة الأطفال",
+      "مدعم بمزيج الفواكه والخضروات الطبيعية"
+    ]
+  },
+  {
+    "id": 53,
+    "brand": "نيوسيل",
+    "name": "بيبتيدات الكولاجين + فيتامين ج وبيوتين، 270 قرصاً",
+    "price": 9500,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الجمال",
+    "badge": "الجمال",
+    "img": "https://i.postimg.cc/3Jmncf4X/1000021957-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يعزز مرونة البشرة ويقوي الشعر والأظافر",
+      "مدعم بفيتامين ج والبيوتين"
+    ]
+  },
+  {
+    "id": 59,
+    "brand": "كاليفورنيا غولد نيوتريشن",
+    "name": "ل-جلوتاثيون (مختزل)، 500 ملجم، 30 كبسولة نباتية",
+    "price": 4680,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الجمال",
+    "badge": "الجمال",
+    "img": "https://i.postimg.cc/8CKH6q9V/1000021969-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "مضاد أكسدة رئيسي يدعم نضارة البشرة وتفتيحها الطبيعي",
+      "يعزز صحة الكبد"
+    ]
+  },
+  {
+    "id": 64,
+    "brand": "سوانسون فيتامينز",
+    "name": "بيكولينات الزنك، 22 ملجم، 60 كبسولة",
+    "price": 3200,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "المناعة",
+    "badge": "المناعة",
+    "img": "https://i.postimg.cc/5NVw64y2/1000021979-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يدعم صحة الجهاز المناعي والنشاط الخلوي",
+      "زنك بيكولينات عالي الامتصاص"
+    ]
+  },
+  {
+    "id": 69,
+    "brand": "كاليفورنيا غولد نيوتريشن",
+    "name": "بروبيوتيك 100 LactoBif®، 100 مليار وحدة تشكيل مستعمرة",
+    "price": 18500,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الجهاز الهضمي",
+    "badge": "الجهاز الهضمي",
+    "img": "https://i.postimg.cc/L80YB24S/1000021988-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يعزز صحة الجهاز الهضمي والمناعة المعوية",
+      "مغلف بشكل فردي للحفاظ على الفعالية"
+    ]
+  },
+  {
+    "id": 77,
+    "brand": "نورديك ناتورالز",
+    "name": "Children's DHA™، للأطفال بعمر سنة فأكبر، بنكهة الفراولة، 119 مل",
+    "price": 7990,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الرضع والاطفال",
+    "badge": "الرضع والاطفال",
+    "img": "https://i.postimg.cc/L875gDDv/1000022007-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يدعم التطور الصحي للدماغ والعينين للأطفال",
+      "بنكهة الفراولة اللذيذة"
+    ]
+  },
+  {
+    "id": 87,
+    "brand": "نورديك ناتورالز",
+    "name": "Ultimate Omega للصغار، للأطفال من عمر 6 سنوات فما فوق، 90 كبسولة",
+    "price": 11500,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الرضع والاطفال",
+    "badge": "الرضع والاطفال",
+    "img": "https://i.postimg.cc/tCvC8kK3/1000022027-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يدعم صحة الدماغ والتركيز والمناعة للأطفال",
+      "بنكهة الفراولة الطبيعية وسهلة البلع"
+    ]
+  },
+  {
+    "id": 88,
+    "brand": "كاليفورنيا غولد نيوتريشن",
+    "name": "قطرات فيتامين د3 للرضع، 400 وحدة دولية، 10 مل",
+    "price": 3500,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الرضع والاطفال",
+    "badge": "الرضع والاطفال",
+    "img": "https://i.postimg.cc/tCNmgmqn/1000022029-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يدعم نمو العظام والمناعة للرضع",
+      "قطرات سائلة خالية من الكحول والغلوتين"
+    ]
+  },
+  {
+    "id": 91,
+    "brand": "بوارون",
+    "name": "Camilia، تسكين آلام التسنين للرضع والأطفال من شهر واحد، 15 جرعة",
+    "price": 4500,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الرضع والاطفال",
+    "badge": "الرضع والاطفال",
+    "img": "https://i.postimg.cc/P563Wp8G/1000022036-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يساعد على تهدئة آلام اللثة أثناء التسنين للرضع",
+      "15 جرعة سائلة جاهزة وخالية من الكحول"
+    ]
+  },
+  {
+    "id": 100,
+    "brand": "كاليفورنيا غولد نيوتريشن",
+    "name": "مجموعة المنتجات الرياضية، كيرياتين مونوهيدريت نقي، 240 كبسولة",
+    "price": 7500,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الرياضة",
+    "badge": "الرياضة",
+    "img": "https://i.postimg.cc/dtw4gm2J/1000022055-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يدعم القوة العضلية والأداء البدني والطاقة أثناء التمارين"
+    ]
+  },
+  {
+    "id": 101,
+    "brand": "كواليتي أوف لايف",
+    "name": "Allerfin® لدعم المناعة الموسمية والجيوب الأنفية، 60 كبسولة",
+    "price": 12800,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "المناعة",
+    "badge": "المناعة",
+    "img": "https://i.postimg.cc/fTDB1jcT/1000022057-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "يدعم صحة الجيوب الأنفية والتنفس والمناعة الموسمية"
+    ]
+  },
+  {
+    "id": 105,
+    "brand": "كاليفورنيا غولد نيوتريشن",
+    "name": "أستازانتين أيسلندي نقي، 12 ملجم، 30 كبسولة هلامية",
+    "price": 4800,
+    "oldPrice": 0,
+    "category": "المكملات الغذائية",
+    "subtag": "الجمال",
+    "badge": "الجمال",
+    "img": "https://i.postimg.cc/x1dg1fp3/1000022065-cutout.png",
+    "options": [
+      "عبوة أصلية"
+    ],
+    "features": [
+      "مضاد أكسدة قوي يدعم صحة البشرة ونضارتها"
+    ]
+  },
+  {
+    "id": 111,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "فستان سهرة ساتان ناعم بقصة انسيابية — موديل #01",
+    "price": 14500,
+    "oldPrice": 17000,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 112,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "بلوزة شيفون أنيقة بربطة عنق — موديل #02",
+    "price": 8500,
+    "oldPrice": 9950,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "S",
+      "M",
+      "L"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 113,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "طقم تنورة وبلوزة عصرية للمشاوير — موديل #03",
+    "price": 14200,
+    "oldPrice": 16500,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 114,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "عباية كاجوال مفتوحة بقماش كريب خفيف — موديل #04",
+    "price": 17600,
+    "oldPrice": 20750,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "52",
+      "54",
+      "56",
+      "58"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 115,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "حقيبة يد صغيرة جلد ناعم بسلسلة ذهبية — موديل #05",
+    "price": 10300,
+    "oldPrice": 12100,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "مقاس قياسي"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 116,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "حقيبة كروس أنيقة عملية للجامعة والمشاوير — موديل #06",
+    "price": 11700,
+    "oldPrice": 13850,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "مقاس قياسي"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 117,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "طقم مجوهرات ناعم مطلي بالذهب — موديل #07",
+    "price": 9200,
+    "oldPrice": 10900,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "طقم كامل"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 118,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "أقراط متدلية عصرية لإطلالة مسائية — موديل #08",
+    "price": 4550,
+    "oldPrice": 5550,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "زوج واحد"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 119,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "وشاح حرير مطبوع بنقشات راقية — موديل #09",
+    "price": 4550,
+    "oldPrice": 5600,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "مقاس واحد"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 120,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "بيجامة نوم حريرية ناعمة بأكمام طويلة — موديل #10",
+    "price": 10600,
+    "oldPrice": 12550,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 121,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "نظارة شمسية نسائية بإطار عصري — موديل #11",
+    "price": 7900,
+    "oldPrice": 9300,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "مقاس واحد"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 122,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "حزام خصر أنيق بإبزيم معدني فاخر — موديل #12",
+    "price": 6700,
+    "oldPrice": 7850,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "M",
+      "L"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 123,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "كارديجان صيفي خفيف مفتوح من الأمام — موديل #13",
+    "price": 10700,
+    "oldPrice": 12600,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "S/M",
+      "L/XL"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 124,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "حذاء فلات مريح مقدمة مدببة — موديل #14",
+    "price": 11550,
+    "oldPrice": 13350,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 125,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "فستان سهرة ساتان ناعم بقصة انسيابية — موديل #15",
+    "price": 15200,
+    "oldPrice": 17700,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 126,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "بلوزة شيفون أنيقة بربطة عنق — موديل #16",
+    "price": 9200,
+    "oldPrice": 10650,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "S",
+      "M",
+      "L"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 127,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "طقم تنورة وبلوزة عصرية للمشاوير — موديل #17",
+    "price": 13500,
+    "oldPrice": 15800,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 128,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "عباية كاجوال مفتوحة بقماش كريب خفيف — موديل #18",
+    "price": 16900,
+    "oldPrice": 20050,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "52",
+      "54",
+      "56",
+      "58"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 129,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "حقيبة يد صغيرة جلد ناعم بسلسلة ذهبية — موديل #19",
+    "price": 11000,
+    "oldPrice": 12800,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "مقاس قياسي"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 130,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "حقيبة كروس أنيقة عملية للجامعة والمشاوير — موديل #20",
+    "price": 12400,
+    "oldPrice": 14550,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "مقاس قياسي"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 131,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "طقم مجوهرات ناعم مطلي بالذهب — موديل #21",
+    "price": 8500,
+    "oldPrice": 10200,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "طقم كامل"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 132,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "أقراط متدلية عصرية لإطلالة مسائية — موديل #22",
+    "price": 3850,
+    "oldPrice": 4850,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "زوج واحد"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 133,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "وشاح حرير مطبوع بنقشات راقية — موديل #23",
+    "price": 5250,
+    "oldPrice": 6300,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "مقاس واحد"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 134,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "بيجامة نوم حريرية ناعمة بأكمام طويلة — موديل #24",
+    "price": 11300,
+    "oldPrice": 13250,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 135,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "نظارة شمسية نسائية بإطار عصري — موديل #25",
+    "price": 7200,
+    "oldPrice": 8600,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "مقاس واحد"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 136,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "حزام خصر أنيق بإبزيم معدني فاخر — موديل #26",
+    "price": 6000,
+    "oldPrice": 7150,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "M",
+      "L"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 137,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "كارديجان صيفي خفيف مفتوح من الأمام — موديل #27",
+    "price": 11400,
+    "oldPrice": 13300,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "S/M",
+      "L/XL"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 138,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "حذاء فلات مريح مقدمة مدببة — موديل #28",
+    "price": 12250,
+    "oldPrice": 14050,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 139,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "فستان سهرة ساتان ناعم بقصة انسيابية — موديل #29",
+    "price": 14500,
+    "oldPrice": 17000,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 140,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "بلوزة شيفون أنيقة بربطة عنق — موديل #30",
+    "price": 8500,
+    "oldPrice": 9950,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "S",
+      "M",
+      "L"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 141,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "طقم تنورة وبلوزة عصرية للمشاوير — موديل #31",
+    "price": 14200,
+    "oldPrice": 16500,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 142,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "عباية كاجوال مفتوحة بقماش كريب خفيف — موديل #32",
+    "price": 17600,
+    "oldPrice": 20750,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "52",
+      "54",
+      "56",
+      "58"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 143,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "حقيبة يد صغيرة جلد ناعم بسلسلة ذهبية — موديل #33",
+    "price": 10300,
+    "oldPrice": 12100,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "مقاس قياسي"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 144,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "حقيبة كروس أنيقة عملية للجامعة والمشاوير — موديل #34",
+    "price": 11700,
+    "oldPrice": 13850,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "مقاس قياسي"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 145,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "طقم مجوهرات ناعم مطلي بالذهب — موديل #35",
+    "price": 9200,
+    "oldPrice": 10900,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "طقم كامل"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 146,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "أقراط متدلية عصرية لإطلالة مسائية — موديل #36",
+    "price": 4550,
+    "oldPrice": 5550,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "زوج واحد"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 147,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "وشاح حرير مطبوع بنقشات راقية — موديل #37",
+    "price": 4550,
+    "oldPrice": 5600,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "مقاس واحد"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 148,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "بيجامة نوم حريرية ناعمة بأكمام طويلة — موديل #38",
+    "price": 10600,
+    "oldPrice": 12550,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 149,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "نظارة شمسية نسائية بإطار عصري — موديل #39",
+    "price": 7900,
+    "oldPrice": 9300,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "مقاس واحد"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 150,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "حزام خصر أنيق بإبزيم معدني فاخر — موديل #40",
+    "price": 6700,
+    "oldPrice": 7850,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "M",
+      "L"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 151,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "كارديجان صيفي خفيف مفتوح من الأمام — موديل #41",
+    "price": 10700,
+    "oldPrice": 12600,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "S/M",
+      "L/XL"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 152,
+    "brand": "شي إن ستايل • صبايا إب",
+    "name": "حذاء فلات مريح مقدمة مدببة — موديل #42",
+    "price": 11550,
+    "oldPrice": 13350,
+    "category": "منتجات شي إن",
+    "badge": "شي إن",
+    "img": "",
+    "options": [
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "features": [
+      "منتج مختار بعناية لقسم منتجات شي إن في متجر صبايا إب",
+      "مواصفات عملية وجودة عالية تناسب إطلالتك اليومية والمناسبات",
+      "إمكانية الاستفسار وتأكيد المقاس واللون مباشرة عبر الواتساب"
+    ]
+  },
+  {
+    "id": 153,
+    "brand": "صبايا إب • كوافير",
+    "name": "سشوار احترافي بقوة تجفيف سريعة للصالونات — إصدار #01",
+    "price": 24500,
+    "oldPrice": 28000,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "220V",
+      "مزدوج"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 154,
+    "brand": "صبايا إب • كوافير",
+    "name": "مكواة سيراميك لفرد وتنعيم الشعر باحترافية — إصدار #02",
+    "price": 20250,
+    "oldPrice": 23800,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "حرارة حتى 230°",
+      "شاشة رقمية"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 155,
+    "brand": "صبايا إب • كوافير",
+    "name": "فير تمويج الشعر (ويفي) للحصول على موجات جذابة — إصدار #03",
+    "price": 18300,
+    "oldPrice": 21100,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "25 مم",
+      "32 مم"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 156,
+    "brand": "صبايا إب • كوافير",
+    "name": "ماسك بروتين مكثف لإصلاح الشعر التالف والمصبوغ — إصدار #04",
+    "price": 10450,
+    "oldPrice": 12400,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "500 مل",
+      "1000 مل"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 157,
+    "brand": "صبايا إب • كوافير",
+    "name": "حمام زيت بالزبدة والأفوكادو لترطيب عميق — إصدار #05",
+    "price": 9400,
+    "oldPrice": 11000,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "500 مل",
+      "1000 مل"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 158,
+    "brand": "صبايا إب • كوافير",
+    "name": "سيروم لمعان وحماية من حرارة التصفيف — إصدار #06",
+    "price": 9350,
+    "oldPrice": 10800,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "100 مل",
+      "200 مل"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 159,
+    "brand": "صبايا إب • كوافير",
+    "name": "فرشاة حرارية دائرية لتصفيف وتكثيف الشعر — إصدار #07",
+    "price": 7500,
+    "oldPrice": 8900,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "مقاس متوسط",
+      "مقاس كبير"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 160,
+    "brand": "صبايا إب • كوافير",
+    "name": "أمبولات تغذية وتقوية بصيلات الشعر ومنع التساقط — إصدار #08",
+    "price": 12600,
+    "oldPrice": 14700,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "علبة 10 أمبولات"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 161,
+    "brand": "صبايا إب • كوافير",
+    "name": "سشوار احترافي بقوة تجفيف سريعة للصالونات — إصدار #09",
+    "price": 25300,
+    "oldPrice": 28800,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "220V",
+      "مزدوج"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 162,
+    "brand": "صبايا إب • كوافير",
+    "name": "مكواة سيراميك لفرد وتنعيم الشعر باحترافية — إصدار #10",
+    "price": 19850,
+    "oldPrice": 23400,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "حرارة حتى 230°",
+      "شاشة رقمية"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 163,
+    "brand": "صبايا إب • كوافير",
+    "name": "فير تمويج الشعر (ويفي) للحصول على موجات جذابة — إصدار #11",
+    "price": 17900,
+    "oldPrice": 20700,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "25 مم",
+      "32 مم"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 164,
+    "brand": "صبايا إب • كوافير",
+    "name": "ماسك بروتين مكثف لإصلاح الشعر التالف والمصبوغ — إصدار #12",
+    "price": 11250,
+    "oldPrice": 13200,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "500 مل",
+      "1000 مل"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 165,
+    "brand": "صبايا إب • كوافير",
+    "name": "حمام زيت بالزبدة والأفوكادو لترطيب عميق — إصدار #13",
+    "price": 9000,
+    "oldPrice": 10600,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "500 مل",
+      "1000 مل"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 166,
+    "brand": "صبايا إب • كوافير",
+    "name": "سيروم لمعان وحماية من حرارة التصفيف — إصدار #14",
+    "price": 8950,
+    "oldPrice": 10400,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "100 مل",
+      "200 مل"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 167,
+    "brand": "صبايا إب • كوافير",
+    "name": "فرشاة حرارية دائرية لتصفيف وتكثيف الشعر — إصدار #15",
+    "price": 8300,
+    "oldPrice": 9700,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "مقاس متوسط",
+      "مقاس كبير"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 168,
+    "brand": "صبايا إب • كوافير",
+    "name": "أمبولات تغذية وتقوية بصيلات الشعر ومنع التساقط — إصدار #16",
+    "price": 12200,
+    "oldPrice": 14300,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "علبة 10 أمبولات"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 169,
+    "brand": "صبايا إب • كوافير",
+    "name": "سشوار احترافي بقوة تجفيف سريعة للصالونات — إصدار #17",
+    "price": 24900,
+    "oldPrice": 28400,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "220V",
+      "مزدوج"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 170,
+    "brand": "صبايا إب • كوافير",
+    "name": "مكواة سيراميك لفرد وتنعيم الشعر باحترافية — إصدار #18",
+    "price": 20650,
+    "oldPrice": 24200,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "حرارة حتى 230°",
+      "شاشة رقمية"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 171,
+    "brand": "صبايا إب • كوافير",
+    "name": "فير تمويج الشعر (ويفي) للحصول على موجات جذابة — إصدار #19",
+    "price": 17500,
+    "oldPrice": 20300,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "25 مم",
+      "32 مم"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 172,
+    "brand": "صبايا إب • كوافير",
+    "name": "ماسك بروتين مكثف لإصلاح الشعر التالف والمصبوغ — إصدار #20",
+    "price": 10850,
+    "oldPrice": 12800,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "500 مل",
+      "1000 مل"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 173,
+    "brand": "صبايا إب • كوافير",
+    "name": "حمام زيت بالزبدة والأفوكادو لترطيب عميق — إصدار #21",
+    "price": 9800,
+    "oldPrice": 11400,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "500 مل",
+      "1000 مل"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 174,
+    "brand": "صبايا إب • كوافير",
+    "name": "سيروم لمعان وحماية من حرارة التصفيف — إصدار #22",
+    "price": 8550,
+    "oldPrice": 10000,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "100 مل",
+      "200 مل"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 175,
+    "brand": "صبايا إب • كوافير",
+    "name": "فرشاة حرارية دائرية لتصفيف وتكثيف الشعر — إصدار #23",
+    "price": 7900,
+    "oldPrice": 9300,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "مقاس متوسط",
+      "مقاس كبير"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 176,
+    "brand": "صبايا إب • كوافير",
+    "name": "أمبولات تغذية وتقوية بصيلات الشعر ومنع التساقط — إصدار #24",
+    "price": 13000,
+    "oldPrice": 15100,
+    "category": "الكوافير والعناية",
+    "badge": "مستحضرات كوافير",
+    "img": "",
+    "options": [
+      "علبة 10 أمبولات"
+    ],
+    "features": [
+      "مستحضر معتمد في كوافير صبايا إب لتجميل السيدات",
+      "نتائج احترافية للعناية بالشعر وحمايته من التقصف والحرارة",
+      "متوفر للتسليم الفوري في إب"
+    ]
+  },
+  {
+    "id": 177,
+    "brand": "صبايا إب • بشرة",
+    "name": "سيروم هيالورونيك أسيد لترطيب البشرة بعمق — عبوة #01",
+    "price": 8900,
+    "oldPrice": 10500,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "30 مل",
+      "50 مل"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 178,
+    "brand": "صبايا إب • بشرة",
+    "name": "سيروم فيتامين سي لإشراقة وتوحيد لون البشرة — عبوة #02",
+    "price": 10250,
+    "oldPrice": 12200,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "30 مل"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 179,
+    "brand": "صبايا إب • بشرة",
+    "name": "سيروم نياسيناميد لتنقية المسام وتقليل اللمعان — عبوة #03",
+    "price": 9700,
+    "oldPrice": 11300,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "30 مل"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 180,
+    "brand": "صبايا إب • بشرة",
+    "name": "غسول وجه لطيف خالٍ من الصابون لجميع أنواع البشرة — عبوة #04",
+    "price": 7750,
+    "oldPrice": 9100,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "150 مل",
+      "250 مل"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 181,
+    "brand": "صبايا إب • بشرة",
+    "name": "كريم مرطب يومي بحاجز حماية للبشرة — عبوة #05",
+    "price": 9500,
+    "oldPrice": 11100,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "50 مل",
+      "100 مل"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 182,
+    "brand": "صبايا إب • بشرة",
+    "name": "واقي شمس شفاف بقوام خفيف دون أثر أبيض — عبوة #06",
+    "price": 12750,
+    "oldPrice": 15100,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "50 مل"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 183,
+    "brand": "صبايا إب • بشرة",
+    "name": "ماسك طين وردي منقي ومهدئ للبشرة — عبوة #07",
+    "price": 6300,
+    "oldPrice": 7500,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "100 جم"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 184,
+    "brand": "صبايا إب • بشرة",
+    "name": "ماء ميسيلار لإزالة المكياج والشوائب بلطف — عبوة #08",
+    "price": 6900,
+    "oldPrice": 8100,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "200 مل",
+      "400 مل"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 185,
+    "brand": "صبايا إب • بشرة",
+    "name": "سيروم هيالورونيك أسيد لترطيب البشرة بعمق — عبوة #09",
+    "price": 9500,
+    "oldPrice": 11100,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "30 مل",
+      "50 مل"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 186,
+    "brand": "صبايا إب • بشرة",
+    "name": "سيروم فيتامين سي لإشراقة وتوحيد لون البشرة — عبوة #10",
+    "price": 9950,
+    "oldPrice": 11900,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "30 مل"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 187,
+    "brand": "صبايا إب • بشرة",
+    "name": "سيروم نياسيناميد لتنقية المسام وتقليل اللمعان — عبوة #11",
+    "price": 9400,
+    "oldPrice": 11000,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "30 مل"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 188,
+    "brand": "صبايا إب • بشرة",
+    "name": "غسول وجه لطيف خالٍ من الصابون لجميع أنواع البشرة — عبوة #12",
+    "price": 8350,
+    "oldPrice": 9700,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "150 مل",
+      "250 مل"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 189,
+    "brand": "صبايا إب • بشرة",
+    "name": "كريم مرطب يومي بحاجز حماية للبشرة — عبوة #13",
+    "price": 9200,
+    "oldPrice": 10800,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "50 مل",
+      "100 مل"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 190,
+    "brand": "صبايا إب • بشرة",
+    "name": "واقي شمس شفاف بقوام خفيف دون أثر أبيض — عبوة #14",
+    "price": 12450,
+    "oldPrice": 14800,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "50 مل"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 191,
+    "brand": "صبايا إب • بشرة",
+    "name": "ماسك طين وردي منقي ومهدئ للبشرة — عبوة #15",
+    "price": 6900,
+    "oldPrice": 8100,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "100 جم"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 192,
+    "brand": "صبايا إب • بشرة",
+    "name": "ماء ميسيلار لإزالة المكياج والشوائب بلطف — عبوة #16",
+    "price": 6600,
+    "oldPrice": 7800,
+    "category": "العناية بالبشرة",
+    "badge": "عناية بالبشرة",
+    "img": "",
+    "options": [
+      "200 مل",
+      "400 مل"
+    ],
+    "features": [
+      "تركيبة لطيفة ومختبرة للعناية اليومية بنضارة البشرة",
+      "ترطيب متوازن يناسب البشرة الحساسة والمختلطة",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 193,
+    "brand": "صبايا إب • عطور",
+    "name": "عطر نسائي فاخر بلمسة الفانيليا والمسك الأبيض — إصدار #01",
+    "price": 14500,
+    "oldPrice": 17500,
+    "category": "العطور والإكسسوارات",
+    "badge": "عطور وإكسسوارات",
+    "img": "",
+    "options": [
+      "50 مل",
+      "100 مل"
+    ],
+    "features": [
+      "فوحان راقٍ وثبات يدوم لساعات طويلة",
+      "تغليف فاخر مناسب للاستخدام الشخصي والإهداء",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 194,
+    "brand": "صبايا إب • عطور",
+    "name": "معطر شعر وجسم بعبير الورد الدمشقي والعنبر — إصدار #02",
+    "price": 7150,
+    "oldPrice": 8550,
+    "category": "العطور والإكسسوارات",
+    "badge": "عطور وإكسسوارات",
+    "img": "",
+    "options": [
+      "150 مل"
+    ],
+    "features": [
+      "فوحان راقٍ وثبات يدوم لساعات طويلة",
+      "تغليف فاخر مناسب للاستخدام الشخصي والإهداء",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 195,
+    "brand": "صبايا إب • عطور",
+    "name": "مجموعة هدايا عطرية أنيقة للمناسبات — إصدار #03",
+    "price": 19200,
+    "oldPrice": 22700,
+    "category": "العطور والإكسسوارات",
+    "badge": "عطور وإكسسوارات",
+    "img": "",
+    "options": [
+      "طقم كامل"
+    ],
+    "features": [
+      "فوحان راقٍ وثبات يدوم لساعات طويلة",
+      "تغليف فاخر مناسب للاستخدام الشخصي والإهداء",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 196,
+    "brand": "صبايا إب • عطور",
+    "name": "مسك الطهارة الملكي المركز برائحة هادئة — إصدار #04",
+    "price": 5200,
+    "oldPrice": 6500,
+    "category": "العطور والإكسسوارات",
+    "badge": "عطور وإكسسوارات",
+    "img": "",
+    "options": [
+      "ربع تولة",
+      "نصف تولة"
+    ],
+    "features": [
+      "فوحان راقٍ وثبات يدوم لساعات طويلة",
+      "تغليف فاخر مناسب للاستخدام الشخصي والإهداء",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 197,
+    "brand": "صبايا إب • عطور",
+    "name": "طقم إكسسوارات يد وساعة نسائية ذهبية ناعمة — إصدار #05",
+    "price": 11850,
+    "oldPrice": 14150,
+    "category": "العطور والإكسسوارات",
+    "badge": "عطور وإكسسوارات",
+    "img": "",
+    "options": [
+      "ذهبي",
+      "روز جولد"
+    ],
+    "features": [
+      "فوحان راقٍ وثبات يدوم لساعات طويلة",
+      "تغليف فاخر مناسب للاستخدام الشخصي والإهداء",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 198,
+    "brand": "صبايا إب • عطور",
+    "name": "بخاخ معطر للملابس والمفارش بعبير الياسمين — إصدار #06",
+    "price": 5500,
+    "oldPrice": 6600,
+    "category": "العطور والإكسسوارات",
+    "badge": "عطور وإكسسوارات",
+    "img": "",
+    "options": [
+      "250 مل"
+    ],
+    "features": [
+      "فوحان راقٍ وثبات يدوم لساعات طويلة",
+      "تغليف فاخر مناسب للاستخدام الشخصي والإهداء",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 199,
+    "brand": "صبايا إب • عطور",
+    "name": "عطر نسائي فاخر بلمسة الفانيليا والمسك الأبيض — إصدار #07",
+    "price": 14500,
+    "oldPrice": 17500,
+    "category": "العطور والإكسسوارات",
+    "badge": "عطور وإكسسوارات",
+    "img": "",
+    "options": [
+      "50 مل",
+      "100 مل"
+    ],
+    "features": [
+      "فوحان راقٍ وثبات يدوم لساعات طويلة",
+      "تغليف فاخر مناسب للاستخدام الشخصي والإهداء",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 200,
+    "brand": "صبايا إب • عطور",
+    "name": "معطر شعر وجسم بعبير الورد الدمشقي والعنبر — إصدار #08",
+    "price": 7150,
+    "oldPrice": 8550,
+    "category": "العطور والإكسسوارات",
+    "badge": "عطور وإكسسوارات",
+    "img": "",
+    "options": [
+      "150 مل"
+    ],
+    "features": [
+      "فوحان راقٍ وثبات يدوم لساعات طويلة",
+      "تغليف فاخر مناسب للاستخدام الشخصي والإهداء",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 201,
+    "brand": "صبايا إب • عطور",
+    "name": "مجموعة هدايا عطرية أنيقة للمناسبات — إصدار #09",
+    "price": 19200,
+    "oldPrice": 22700,
+    "category": "العطور والإكسسوارات",
+    "badge": "عطور وإكسسوارات",
+    "img": "",
+    "options": [
+      "طقم كامل"
+    ],
+    "features": [
+      "فوحان راقٍ وثبات يدوم لساعات طويلة",
+      "تغليف فاخر مناسب للاستخدام الشخصي والإهداء",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 202,
+    "brand": "صبايا إب • عطور",
+    "name": "مسك الطهارة الملكي المركز برائحة هادئة — إصدار #10",
+    "price": 5200,
+    "oldPrice": 6500,
+    "category": "العطور والإكسسوارات",
+    "badge": "عطور وإكسسوارات",
+    "img": "",
+    "options": [
+      "ربع تولة",
+      "نصف تولة"
+    ],
+    "features": [
+      "فوحان راقٍ وثبات يدوم لساعات طويلة",
+      "تغليف فاخر مناسب للاستخدام الشخصي والإهداء",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 203,
+    "brand": "صبايا إب • عطور",
+    "name": "طقم إكسسوارات يد وساعة نسائية ذهبية ناعمة — إصدار #11",
+    "price": 11850,
+    "oldPrice": 14150,
+    "category": "العطور والإكسسوارات",
+    "badge": "عطور وإكسسوارات",
+    "img": "",
+    "options": [
+      "ذهبي",
+      "روز جولد"
+    ],
+    "features": [
+      "فوحان راقٍ وثبات يدوم لساعات طويلة",
+      "تغليف فاخر مناسب للاستخدام الشخصي والإهداء",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  },
+  {
+    "id": 204,
+    "brand": "صبايا إب • عطور",
+    "name": "بخاخ معطر للملابس والمفارش بعبير الياسمين — إصدار #12",
+    "price": 5500,
+    "oldPrice": 6600,
+    "category": "العطور والإكسسوارات",
+    "badge": "عطور وإكسسوارات",
+    "img": "",
+    "options": [
+      "250 مل"
+    ],
+    "features": [
+      "فوحان راقٍ وثبات يدوم لساعات طويلة",
+      "تغليف فاخر مناسب للاستخدام الشخصي والإهداء",
+      "متوفر لدى صبايا إب لتجميل السيدات"
+    ]
+  }
+];
+
+    // تصنيف ذكي للمنتجات لضمان عمل جميع القوائم الفرعية بسلاسة ودقة
+    function classifySupplementSub(p) {
+      const text = (p.name + " " + (p.subtag || "") + " " + (p.features || []).join(" ")).toLowerCase();
+      if (text.includes("للرضع") || text.includes("للأطفال") || text.includes("للاطفال") || text.includes("التسنين") || text.includes("children") || text.includes("للمراهقين") || text.includes("للصغار")) {
+        return "الرضع والاطفال";
+      }
+      if (text.includes("كرياتين") || text.includes("الرياضية") || text.includes("bcaa") || text.includes("العضلات") || text.includes("التمارين") || text.includes("التحمل") || text.includes("الاداء") || text.includes("الأداء")) {
+        return "الرياضة";
+      }
+      if (text.includes("المناعة") || text.includes("مناعي") || text.includes("الزنك") || text.includes("زنك") || text.includes("allerfin") || text.includes("الجيوب") || text.includes("سيلينيوم")) {
+        return "المناعة";
+      }
+      if (p.subtag === "الجمال" || text.includes("كولاجين") || text.includes("بيوتين") || text.includes("البشرة") || text.includes("الشعر") || text.includes("الأظافر") || text.includes("جلوتاثيون") || text.includes("سيستين") || text.includes("أستازانتين")) {
+        return "الجمال";
+      }
+      if (p.subtag === "الجهاز الهضمي" || text.includes("بروبيوتيك") || text.includes("هضم") || text.includes("المعدة") || text.includes("الأمعاء") || text.includes("الكبد") || text.includes("tudca") || text.includes("pepzin")) {
+        return "الجهاز الهضمي";
+      }
+      if (p.subtag === "الفيتامينات" || text.includes("فيتامين") || text.includes("فولات") || text.includes("الفوليك") || text.includes("حديد") || text.includes("كالسيوم")) {
+        return "الفيتامينات";
+      }
+      return "المناعة";
+    }
+
+    function classifySheinSub(p) {
+      const name = p.name;
+      if (name.includes("عباية") || name.includes("كارديجان")) return "عبايات وكارديجان";
+      if (name.includes("حقيبة") || name.includes("حذاء")) return "حقائب وأحذية";
+      if (name.includes("مجوهرات") || name.includes("أقراط") || name.includes("نظارة") || name.includes("حزام") || name.includes("وشاح") || name.includes("إكسسوارات")) return "إكسسوارات ومجوهرات";
+      return "فساتين وملابس";
+    }
+
+    // حالة التطبيق
+    let currentSection = "home"; // home | salon | supplements | shein | skincare | perfumes
+    let currentSubCat = "الكل";
+    let visibleCount = STORE_CONFIG.pageSize;
+    let gridLayoutIndex = 0; // 0 => 2 cols, 1 => 3 cols, 2 => 4 cols
+    let cart = JSON.parse(localStorage.getItem("sabya_cart_v2") || "[]");
+    let favorites = JSON.parse(localStorage.getItem("sabya_favs_v2") || "[]");
+    let selectedDetailOption = "";
+
+    // تهيئة الوضع (افتراضي: نهاري هادئ وجذاب)
+    function initTheme() {
+      const savedTheme = localStorage.getItem("sabya_theme_v2");
+      if (savedTheme === "dark") {
+        document.body.classList.add("dark-mode");
+        document.getElementById("themeIcon").className = "fa-solid fa-sun";
+      } else {
+        document.body.classList.remove("dark-mode");
+        document.getElementById("themeIcon").className = "fa-solid fa-moon";
+      }
+    }
+
+    function toggleThemeMode() {
+      const isDark = document.body.classList.toggle("dark-mode");
+      localStorage.setItem("sabya_theme_v2", isDark ? "dark" : "light");
+      document.getElementById("themeIcon").className = isDark ? "fa-solid fa-sun" : "fa-solid fa-moon";
+      showToast(isDark ? "تم تفعيل الوضع الليلي الهادئ" : "تم تفعيل المظهر النهاري المشرق");
+    }
+
+    // فتح وإغلاق القائمة الرئيسية ≡
+    function toggleMainMenu() {
+      const panel = document.getElementById("mainMenuPanel");
+      const btn = document.getElementById("menuToggleBtn");
+      const isOpen = panel.classList.toggle("open");
+      btn.classList.toggle("active", isOpen);
+      btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    }
+
+    function closeMainMenu() {
+      const panel = document.getElementById("mainMenuPanel");
+      const btn = document.getElementById("menuToggleBtn");
+      panel.classList.remove("open");
+      btn.classList.remove("active");
+      btn.setAttribute("aria-expanded", "false");
+    }
+
+    // التنقل السلس بين الأقسام
+    function navigateToSection(sectionKey, subCatOverride = null) {
+      currentSection = sectionKey;
+      visibleCount = STORE_CONFIG.pageSize;
+
+      // مسح البحث عند الانتقال لقسم جديد لسهولة التصفح
+      const searchEl = document.getElementById("searchInput");
+      if (searchEl.value.trim()) {
+        searchEl.value = "";
+        document.getElementById("clearSearchBtn").classList.remove("visible");
+      }
+
+      // تحديث حالة أزرار القائمة الرئيسية
+      document.querySelectorAll(".menu-card-item").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.section === sectionKey);
+      });
+
+      // تحديث أزرار الشريط السفلي
+      document.getElementById("navHomeBtn").classList.toggle("active", sectionKey === "home");
+      document.getElementById("navSalonBtn").classList.toggle("active", sectionKey === "salon" && subCatOverride === "الحجز");
+
+      // إعداد القوائم الفرعية إن وجدت
+      const subConfig = SECTION_SUBS[sectionKey];
+      const subStrip = document.getElementById("subcatsStrip");
+      const subRow = document.getElementById("subcatsPillsRow");
+      const subHeader = document.getElementById("subcatsHeaderTitle");
+
+      if (subConfig) {
+        currentSubCat = subCatOverride || subConfig.defaultSub;
+        subHeader.innerHTML = `<i class="fa-solid ${subConfig.icon}"></i><span>${subConfig.title}</span>`;
+        subRow.innerHTML = subConfig.items.map(item => `
+          <button type="button" class="sub-pill ${item.id === currentSubCat ? "active" : ""}" onclick="selectSubCategory('${item.id}')">
+            <i class="fa-solid ${item.icon}"></i>
+            <span>${item.label}</span>
+          </button>
+        `).join("");
+        subStrip.classList.add("visible");
+      } else {
+        currentSubCat = "الكل";
+        subStrip.classList.remove("visible");
+      }
+
+      closeMainMenu();
+      renderStoreView();
+    }
+
+    function selectSubCategory(subId) {
+      currentSubCat = subId;
+      visibleCount = STORE_CONFIG.pageSize;
+
+      document.querySelectorAll("#subcatsPillsRow .sub-pill").forEach(pill => {
+        const label = pill.querySelector("span").textContent.trim();
+        pill.classList.toggle("active", label === subId);
+      });
+
+      document.getElementById("navSalonBtn").classList.toggle("active", currentSection === "salon" && subId === "الحجز");
+      renderStoreView();
+    }
+
+    function resetStoreHome() {
+      navigateToSection("home");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // البحث الفوري عبر كامل المتجر
+    function handleSearchInput() {
+      const val = document.getElementById("searchInput").value;
+      document.getElementById("clearSearchBtn").classList.toggle("visible", val.trim().length > 0);
+      visibleCount = STORE_CONFIG.pageSize;
+      renderStoreView();
+    }
+
+    function clearSearch() {
+      document.getElementById("searchInput").value = "";
+      document.getElementById("clearSearchBtn").classList.remove("visible");
+      visibleCount = STORE_CONFIG.pageSize;
+      renderStoreView();
+    }
+
+    // تصفية المنتجات حسب القسم والبحث
+    function getFilteredProducts() {
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+      const sortMode = document.getElementById("sortSelect").value;
+
+      let list = PRODUCTS.filter(p => {
+        // إذا كان هناك نص بحث: ابحث في كل منتجات المتجر بسلاسة
+        if (query) {
+          const hay = `${p.name} ${p.brand} ${p.category} ${p.badge || ""} ${(p.features || []).join(" ")}`.toLowerCase();
+          return hay.includes(query);
+        }
+
+        // الرئيسية: مختصة بمنتجات المحل فقط (كوافير، عناية بالبشرة، عطور وإكسسوارات)
+        if (currentSection === "home") {
+          return (
+            p.category === "الكوافير والعناية" ||
+            p.category === "العناية بالبشرة" ||
+            p.category === "العطور والإكسسوارات"
+          );
+        }
+
+        if (currentSection === "salon") {
+          return p.category === "الكوافير والعناية";
+        }
+
+        if (currentSection === "supplements") {
+          if (p.category !== "المكملات الغذائية") return false;
+          if (currentSubCat === "الكل") return true;
+          return classifySupplementSub(p) === currentSubCat;
+        }
+
+        if (currentSection === "shein") {
+          if (p.category !== "منتجات شي إن") return false;
+          if (currentSubCat === "الكل") return true;
+          return classifySheinSub(p) === currentSubCat;
+        }
+
+        if (currentSection === "skincare") {
+          return p.category === "العناية بالبشرة";
+        }
+
+        if (currentSection === "perfumes") {
+          return p.category === "العطور والإكسسوارات";
+        }
+
+        return true;
+      });
+
+      if (sortMode === "price-asc") {
+        list = [...list].sort((a, b) => a.price - b.price);
+      } else if (sortMode === "price-desc") {
+        list = [...list].sort((a, b) => b.price - a.price);
+      }
+
+      return list;
+    }
+
+    // عرض واجهة المتجر (منتجات أو حجز كوافير)
+    function renderStoreView() {
+      const query = document.getElementById("searchInput").value.trim();
+      const badgeEl = document.getElementById("currentSectionBadge");
+      const countEl = document.getElementById("productsCountLabel");
+      const bookingSec = document.getElementById("bookingSection");
+      const productsSec = document.getElementById("productsSection");
+      const toolbarControls = document.getElementById("toolbarControls");
+
+      // حالة عرض قائمة "الحجز" في قسم الكوافير (بدون بحث نشط)
+      if (!query && currentSection === "salon" && currentSubCat === "الحجز") {
+        badgeEl.textContent = "قسم الكوافير • الحجز والمواعيد";
+        countEl.textContent = `${SALON_SERVICES.length} خدمات متاحة للحجز`;
+        bookingSec.classList.add("visible");
+        productsSec.style.display = "none";
+        toolbarControls.style.display = "none";
+        renderSalonServices();
+        return;
+      }
+
+      bookingSec.classList.remove("visible");
+      productsSec.style.display = "block";
+      toolbarControls.style.display = "flex";
+
+      // تحديث عنوان الشارة
+      if (query) {
+        badgeEl.textContent = `نتائج البحث في المتجر: "${query}"`;
+      } else {
+        const sectionNames = {
+          home: "الرئيسية • تشكيلة المحل",
+          salon: "الكوافير • مستحضرات الكوافير",
+          supplements: `المكملات الغذائية • ${currentSubCat}`,
+          shein: `قسم شي إن • ${currentSubCat}`,
+          skincare: "قسم العناية بالبشرة",
+          perfumes: "قسم العطور والإكسسوارات"
+        };
+        badgeEl.textContent = sectionNames[currentSection] || "صبايا إب";
+      }
+
+      const filtered = getFilteredProducts();
+      const slice = filtered.slice(0, visibleCount);
+      countEl.textContent = `${filtered.length} منتج`;
+
+      const grid = document.getElementById("productsGrid");
+      if (slice.length === 0) {
+        grid.innerHTML = `
+          <div class="empty-state">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <div style="font-weight: 800; font-size: 0.95rem; margin-bottom: 6px;">لا توجد منتجات مطابقة لبحثك حالياً</div>
+            <p style="font-size: 0.78rem; margin-bottom: 12px;">جربي البحث بكلمة أخرى أو اطلبي المنتج مباشرة عبر خدمة الطلب الخاص.</p>
+            <button class="btn-primary-glow" onclick="openCustomOrderModal()"><i class="fa-solid fa-wand-magic-sparkles"></i> طلب خاص</button>
+          </div>
+        `;
+        document.getElementById("loadMoreWrap").style.display = "none";
+        return;
+      }
+
+      grid.innerHTML = slice.map(p => {
+        const isFav = favorites.includes(p.id);
+        const subLabel = p.category === "المكملات الغذائية" ? classifySupplementSub(p) : p.category;
+        const placeholderIcon =
+          p.category === "الكوافير والعناية" ? "fa-scissors" :
+          p.category === "منتجات شي إن" ? "fa-shirt" :
+          p.category === "العناية بالبشرة" ? "fa-spa" :
+          p.category === "العطور والإكسسوارات" ? "fa-gem" : "fa-capsules";
+
+        const imgHtml = p.img
+          ? `<img src="${p.img}" alt="${p.name}" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+             <div class="img-placeholder-box" style="display:none;"><i class="fa-solid ${placeholderIcon}"></i><span>${p.category}</span></div>`
+          : `<div class="img-placeholder-box"><i class="fa-solid ${placeholderIcon}"></i><span>${p.category}</span></div>`;
+
+        return `
+          <article class="product-card">
+            <div>
+              <div class="prod-img-wrap" onclick="openProductDetail(${p.id})">
+                ${p.badge ? `<span class="prod-tag">${p.badge}</span>` : ""}
+                <div class="card-float-actions" onclick="event.stopPropagation()">
+                  <button class="float-act-btn ${isFav ? "active" : ""}" onclick="toggleFavorite(${p.id})" title="المفضلة">
+                    <i class="${isFav ? "fa-solid" : "fa-regular"} fa-heart"></i>
+                  </button>
+                  <button class="float-act-btn" onclick="openProductDetail(${p.id})" title="التفاصيل">
+                    <i class="fa-solid fa-eye"></i>
+                  </button>
+                </div>
+                ${imgHtml}
+              </div>
+
+              <div class="prod-meta-top">
+                <span class="prod-brand">${p.brand}</span>
+                <span class="prod-cat-label">${subLabel}</span>
+              </div>
+
+              <h3 class="prod-title" onclick="openProductDetail(${p.id})">${p.name}</h3>
+            </div>
+
+            <div>
+              <div class="prod-price-row">
+                <span class="prod-price">${formatPrice(p.price)}</span>
+                ${p.oldPrice && p.oldPrice > p.price ? `<span class="prod-old-price">${formatPrice(p.oldPrice)}</span>` : ""}
+              </div>
+
+              <button class="btn-add-prod" onclick="addToCart(${p.id})">
+                <i class="fa-solid fa-cart-plus"></i>
+                <span>أضيفي للسلة</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      const loadMoreWrap = document.getElementById("loadMoreWrap");
+      if (filtered.length > visibleCount) {
+        loadMoreWrap.style.display = "flex";
+        document.getElementById("loadMoreInfo").textContent = `تم عرض ${slice.length} من أصل ${filtered.length} منتج`;
+      } else {
+        loadMoreWrap.style.display = "none";
+      }
+    }
+
+    function renderSalonServices() {
+      const grid = document.getElementById("salonServicesGrid");
+      grid.innerHTML = SALON_SERVICES.map(s => `
+        <div class="service-card">
+          <div>
+            <div class="service-card-top">
+              <div class="service-icon-box"><i class="fa-solid ${s.icon}"></i></div>
+              <div>
+                <h3 class="service-title">${s.title}</h3>
+                <p class="service-desc">${s.desc}</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="service-meta">
+              <span class="service-duration"><i class="fa-regular fa-clock"></i> ${s.duration}</span>
+              <span class="service-price-tag">${s.price}</span>
+            </div>
+            <button class="btn-add-prod" style="margin-top: 10px;" onclick="openBookingModal('${s.title}')">
+              <i class="fa-solid fa-calendar-check"></i>
+              <span>احجزي موعدك الآن</span>
+            </button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function loadMoreProducts() {
+      visibleCount += STORE_CONFIG.pageSize;
+      renderStoreView();
+    }
+
+    function formatPrice(val) {
+      return Number(val).toLocaleString("en-US") + " " + STORE_CONFIG.currency;
+    }
+
+    // تغيير عدد الأعمدة
+    function cycleGridLayout() {
+      const grid = document.getElementById("productsGrid");
+      const label = document.getElementById("layoutLabel");
+      gridLayoutIndex = (gridLayoutIndex + 1) % 3;
+      grid.classList.remove("cols-3", "cols-4");
+      if (gridLayoutIndex === 1) {
+        grid.classList.add("cols-3");
+        label.textContent = "3 أعمدة";
+      } else if (gridLayoutIndex === 2) {
+        grid.classList.add("cols-4");
+        label.textContent = "4 أعمدة";
+      } else {
+        label.textContent = "2 أعمدة";
+      }
+    }
+
+    // بنر العروض المتحرك
+    let heroIndex = 0;
+    function goToHeroSlide(idx) {
+      heroIndex = idx;
+      const track = document.getElementById("heroTrack");
+      if (track) track.style.transform = `translateX(${idx * 100}%)`;
+      document.querySelectorAll(".hero-dot").forEach((d, i) => d.classList.toggle("active", i === idx));
+    }
+
+    setInterval(() => {
+      heroIndex = (heroIndex + 1) % 3;
+      goToHeroSlide(heroIndex);
+    }, 5500);
+
+    // تفاصيل المنتج
+    function openProductDetail(id) {
+      const p = PRODUCTS.find(item => item.id === id);
+      if (!p) return;
+      selectedDetailOption = (p.options && p.options[0]) || "";
+
+      document.getElementById("detailModalTitle").textContent = p.brand;
+      const imgHtml = p.img
+        ? `<img src="${p.img}" alt="${p.name}" />`
+        : `<div class="img-placeholder-box"><i class="fa-solid fa-sparkles"></i><span>${p.category}</span></div>`;
+
+      const optionsHtml = (p.options && p.options.length)
+        ? `<div style="font-size:0.76rem; font-weight:800; margin-top:8px;">الخيارات المتوفرة:</div>
+           <div class="option-chips">
+             ${p.options.map((opt, idx) => `<button type="button" class="option-chip ${idx === 0 ? "selected" : ""}" onclick="selectDetailOption(this, '${opt}')">${opt}</button>`).join("")}
+           </div>`
+        : "";
+
+      const featuresHtml = (p.features && p.features.length)
+        ? `<div style="font-size:0.78rem; font-weight:800;">المميزات والتفاصيل:</div>
+           <ul class="features-list">
+             ${p.features.map(f => `<li><i class="fa-solid fa-circle-check"></i><span>${f}</span></li>`).join("")}
+           </ul>`
+        : "";
+
+      document.getElementById("detailModalBody").innerHTML = `
+        <div class="detail-hero-img">${imgHtml}</div>
+        <div style="font-size:0.72rem; color:var(--accent-gold); font-weight:800;">${p.category}</div>
+        <h3 style="font-size:1.02rem; font-weight:900; margin:4px 0 8px;">${p.name}</h3>
+        <div style="font-size:1.1rem; font-weight:900; color:var(--accent-rose); margin-bottom:8px;">${formatPrice(p.price)}</div>
+        ${optionsHtml}
+        ${featuresHtml}
+      `;
+
+      document.getElementById("detailModalFoot").innerHTML = `
+        <button class="btn-add-prod" style="padding: 11px; font-size: 0.86rem;" onclick="addToCart(${p.id}, selectedDetailOption); closeModal('detailModal');">
+          <i class="fa-solid fa-bag-shopping"></i> إضافة إلى السلة
+        </button>
+      `;
+
+      document.getElementById("detailModal").classList.add("open");
+    }
+
+    function selectDetailOption(btn, opt) {
+      selectedDetailOption = opt;
+      btn.parentElement.querySelectorAll(".option-chip").forEach(c => c.classList.remove("selected"));
+      btn.classList.add("selected");
+    }
+
+    // نافذة الحجز
+    function openBookingModal(serviceTitle) {
+      document.getElementById("bookingServiceName").value = serviceTitle;
+      const today = new Date().toISOString().split("T")[0];
+      document.getElementById("bookingDate").value = today;
+      document.getElementById("bookingModal").classList.add("open");
+    }
+
+    function confirmSalonBooking() {
+      const srv = document.getElementById("bookingServiceName").value;
+      const client = document.getElementById("bookingClientName").value.trim() || "عميلة صبايا إب";
+      const date = document.getElementById("bookingDate").value || "أقرب موعد";
+      const slot = document.getElementById("bookingTimeSlot").value;
+      const notes = document.getElementById("bookingNotes").value.trim();
+
+      let msg = `مرحباً صبايا إب لتجميل السيدات 🌸\nأرغب بحجز موعد في قسم الكوافير:\n`;
+      msg += `• الخدمة: ${srv}\n`;
+      msg += `• الاسم: ${client}\n`;
+      msg += `• التاريخ: ${date}\n`;
+      msg += `• الفترة: ${slot}\n`;
+      if (notes) msg += `• ملاحظات: ${notes}\n`;
+
+      window.open(`https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`, "_blank");
+      closeModal("bookingModal");
+    }
+
+    // السلة والمفضلة
+    function saveState() {
+      localStorage.setItem("sabya_cart_v2", JSON.stringify(cart));
+      localStorage.setItem("sabya_favs_v2", JSON.stringify(favorites));
+      updateBadges();
+    }
+
+    function updateBadges() {
+      const totalQty = cart.reduce((acc, item) => acc + item.qty, 0);
+      document.getElementById("headerCartBadge").textContent = totalQty;
+      document.getElementById("bottomCartBadge").textContent = totalQty;
+      document.getElementById("favCountBadge").textContent = favorites.length;
+    }
+
+    function addToCart(id, option = "") {
+      const p = PRODUCTS.find(item => item.id === id);
+      if (!p) return;
+      const chosenOpt = option || (p.options && p.options[0]) || "";
+      const existing = cart.find(c => c.id === id && c.option === chosenOpt);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ id: p.id, name: p.name, price: p.price, option: chosenOpt, qty: 1 });
+      }
+      saveState();
+      showToast("تمت الإضافة إلى السلة بنجاح");
+    }
+
+    function toggleFavorite(id) {
+      const idx = favorites.indexOf(id);
+      if (idx > -1) {
+        favorites.splice(idx, 1);
+        showToast("تمت الإزالة من المفضلة");
+      } else {
+        favorites.push(id);
+        showToast("تمت الإضافة إلى المفضلة");
+      }
+      saveState();
+      renderStoreView();
+    }
+
+    function openCartModal() {
+      const body = document.getElementById("cartModalBody");
+      const foot = document.getElementById("cartModalFoot");
+
+      if (cart.length === 0) {
+        body.innerHTML = `<div style="text-align:center; padding:32px 12px; color:var(--text-secondary);">سلة المشتريات فارغة حالياً</div>`;
+        foot.innerHTML = "";
+      } else {
+        let total = 0;
+        body.innerHTML = cart.map((item, idx) => {
+          total += item.price * item.qty;
+          return `
+            <div class="cart-item-row">
+              <div style="flex:1; min-width:0;">
+                <div style="font-size:0.82rem; font-weight:800; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${item.name}</div>
+                <div style="font-size:0.7rem; color:var(--text-muted);">${item.option ? `الخيار: ${item.option} • ` : ""}${formatPrice(item.price)}</div>
+              </div>
+              <div class="qty-box">
+                <button class="qty-btn" onclick="changeCartQty(${idx}, -1)">-</button>
+                <span style="font-size:0.8rem; font-weight:800;">${item.qty}</span>
+                <button class="qty-btn" onclick="changeCartQty(${idx}, 1)">+</button>
+              </div>
+            </div>
+          `;
+        }).join("");
+
+        foot.innerHTML = `
+          <div style="display:flex; justify-content:space-between; font-weight:900; font-size:0.92rem; margin-bottom:10px;">
+            <span>الإجمالي التقديري:</span>
+            <span style="color:var(--accent-rose);">${formatPrice(total)}</span>
+          </div>
+          <button class="btn-whatsapp-confirm" onclick="checkoutCartWhatsApp()">
+            <i class="fa-brands fa-whatsapp"></i> إرسال الطلب عبر الواتساب
+          </button>
+        `;
+      }
+      document.getElementById("cartModal").classList.add("open");
+    }
+
+    function changeCartQty(idx, delta) {
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      saveState();
+      openCartModal();
+    }
+
+    function clearCart() {
+      cart = [];
+      saveState();
+      openCartModal();
+    }
+
+    function checkoutCartWhatsApp() {
+      if (!cart.length) return;
+      let total = 0;
+      let msg = `مرحباً صبايا إب لتجميل السيدات 🌸\nأرغب بطلب المنتجات التالية:\n\n`;
+      cart.forEach((item, i) => {
+        const sub = item.price * item.qty;
+        total += sub;
+        msg += `${i + 1}. ${item.name} ${item.option ? `(${item.option})` : ""} × ${item.qty} = ${formatPrice(sub)}\n`;
+      });
+      msg += `\nالإجمالي: ${formatPrice(total)}`;
+      window.open(`https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+
+    function openFavoritesModal() {
+      const body = document.getElementById("favModalBody");
+      const favItems = PRODUCTS.filter(p => favorites.includes(p.id));
+      if (!favItems.length) {
+        body.innerHTML = `<div style="text-align:center; padding:32px 12px; color:var(--text-secondary);">لا توجد منتجات في المفضلة بعد</div>`;
+      } else {
+        body.innerHTML = favItems.map(p => `
+          <div class="cart-item-row">
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:0.82rem; font-weight:800;">${p.name}</div>
+              <div style="font-size:0.72rem; color:var(--accent-rose); font-weight:800;">${formatPrice(p.price)}</div>
+            </div>
+            <button class="btn-primary-glow" style="padding:6px 10px; font-size:0.74rem;" onclick="addToCart(${p.id})">أضيفي للسلة</button>
+          </div>
+        `).join("");
+      }
+      document.getElementById("favModal").classList.add("open");
+    }
+
+    function openCustomOrderModal() {
+      document.getElementById("customOrderModal").classList.add("open");
+    }
+
+    function submitCustomWhatsAppOrder() {
+      const type = document.getElementById("customType").value;
+      const details = document.getElementById("customDetails").value.trim();
+      const notes = document.getElementById("customNotes").value.trim();
+      if (!details) {
+        showToast("يرجى كتابة اسم المنتج أو تفاصيل الطلب أولاً");
+        return;
+      }
+      let msg = `مرحباً صبايا إب لتجميل السيدات 🌸\nلدي طلب مخصص:\n• القسم: ${type}\n• التفاصيل: ${details}\n`;
+      if (notes) msg += `• ملاحظات: ${notes}\n`;
+      window.open(`https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`, "_blank");
+      closeModal("customOrderModal");
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove("open");
+    }
+
+    function backdropClose(e, id) {
+      if (e.target.id === id) closeModal(id);
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toastBanner");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2400);
+    }
+
+    // التشغيل الأولي
+    initTheme();
+    updateBadges();
+    renderStoreView();
+  </script>
+</body>
+</html>
